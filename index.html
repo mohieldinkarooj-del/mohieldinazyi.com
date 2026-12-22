@@ -1,0 +1,1673 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" id="metaDesc" content="محي الدين عزي — صانع محتوى رقمي ومصمم يتعلم الذكاء الاصطناعي بالإنشاء. فيديو، تصميم، إعلانات قصيرة ومحتوى بالذكاء الاصطناعي. للتواصل: info@mohieldinazyi.com" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mohieldin Azyi — محي الدين عزي" />
+    <meta property="og:description" content="Digital content creator and designer learning AI by creating. Video, design, short ads and AI content." />
+    <meta property="og:url" content="https://mohieldinazyi.com" />
+    <link rel="canonical" href="https://mohieldinazyi.com/" />
+    <meta name="theme-color" content="#0d0906" />
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"Person","name":"Mohieldin Azyi","alternateName":"محي الدين عزي","url":"https://mohieldinazyi.com/","email":"info@mohieldinazyi.com","jobTitle":"Digital content creator and designer","sameAs":["https://facebook.com/Mohieldin.Azyi","https://instagram.com/mohieldin.azyi","https://www.tiktok.com/@mohieldin.azyi"]}
+    </script>
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230d0906'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='26' fill='%23d9b45b' text-anchor='middle'%3EMA%3C/text%3E%3C/svg%3E" />
+    <title>Mohieldin Azyi — محي الدين عزي</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Marcellus&display=swap" rel="stylesheet" />
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]), textarea { min-height: 2.25rem; }
+      body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+
+      :root {
+        --bg: #0d0906;
+        --bg-deep: #070503;
+        --gold: #d9b45b;
+        --gold-bright: #f2d98c;
+        --gold-pale: #f6ead0;
+        --ink: #f3e9d2;
+        --ink-soft: #cbbd9c;
+        --ink-faint: #a08e6d;
+        --line: rgba(217, 180, 91, 0.28);
+        --line-soft: rgba(217, 180, 91, 0.16);
+        --surface: rgba(255, 219, 140, 0.045);
+        --surface-strong: rgba(255, 219, 140, 0.08);
+        --shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+      }
+
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        *, *::before, *::after { animation: none !important; transition: none !important; }
+        .reveal { opacity: 1 !important; transform: none !important; }
+      }
+      body {
+        margin: 0;
+        background: var(--bg-deep);
+        color: var(--ink);
+        font-family: "IBM Plex Sans Arabic", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 17px;
+        line-height: 1.8;
+        overflow-x: hidden;
+      }
+      /* Golden clouds, brighter top-left and top-right, dark centre — like the original */
+      body::before {
+        content: ""; position: fixed; inset: 0; z-index: 0; pointer-events: none;
+        background:
+          radial-gradient(ellipse 55% 42% at 8% -6%, rgba(232, 190, 96, 0.34), rgba(160, 110, 40, 0.12) 45%, transparent 70%),
+          radial-gradient(ellipse 55% 42% at 94% -6%, rgba(232, 190, 96, 0.30), rgba(160, 110, 40, 0.10) 45%, transparent 70%),
+          radial-gradient(ellipse 70% 50% at 50% 115%, rgba(150, 102, 38, 0.16), transparent 65%),
+          radial-gradient(ellipse 90% 70% at 50% 45%, #17100a 0%, var(--bg) 55%, var(--bg-deep) 100%);
+      }
+      #dust { position: fixed; inset: 0; z-index: 0; pointer-events: none; }
+      .page { position: relative; z-index: 1; }
+      .latin { font-family: "Marcellus", Georgia, serif; letter-spacing: 0.04em; }
+      a { color: var(--gold-bright); }
+      ::selection { background: rgba(217, 180, 91, 0.4); color: #fff8e7; }
+      :focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 3px; border-radius: 6px; }
+
+      .wrap { max-width: 1120px; margin: 0 auto; padding-left: 52px; padding-right: 22px; }
+      @media (min-width: 900px) { .wrap { padding-left: 34px; padding-right: 34px; } }
+
+      /* ---------- Header: MA AZYI logo top-left, language choice top-right ---------- */
+      .nav {
+        position: fixed; top: 0; left: 0; right: 0; z-index: 20; direction: ltr;
+        transition: background 0.3s ease, border-color 0.3s ease;
+        border-bottom: 1px solid transparent;
+      }
+      .nav.scrolled {
+        background: rgba(10, 7, 4, 0.82);
+        backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+        border-bottom-color: var(--line-soft);
+      }
+      .nav-inner {
+        max-width: 1240px; margin: 0 auto; padding: 14px 20px;
+        display: flex; align-items: center; justify-content: space-between; gap: 14px;
+      }
+      .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: var(--gold-pale); }
+      .brand-mark {
+        position: relative; display: block; flex: none;
+        width: 56px; height: 56px;
+        box-shadow: 0 6px 22px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(217, 180, 91, 0.35), 0 0 18px rgba(217, 180, 91, 0.22);
+      }
+      .brand-mark img {
+        position: absolute; inset: 0; width: 100%; height: 100%;
+        object-fit: cover; object-position: center 22%; display: block;
+        transition: transform 0.35s ease, filter 0.35s ease;
+      }
+      .brand:hover .brand-mark img { transform: scale(1.07); filter: brightness(1.06); }
+      .brand-mark::before, .brand-mark::after,
+      .brand-mark i::before, .brand-mark i::after { z-index: 2; pointer-events: none; }
+      .brand-mark::before, .brand-mark::after,
+      .brand-mark i::before, .brand-mark i::after {
+        content: ""; position: absolute; width: 15px; height: 15px; border: 2px solid var(--gold);
+      }
+      .brand-mark::before { top: 0; left: 0; border-right: 0; border-bottom: 0; }
+      .brand-mark::after { top: 0; right: 0; border-left: 0; border-bottom: 0; }
+      .brand-mark i::before { bottom: 0; left: 0; border-right: 0; border-top: 0; }
+      .brand-mark i::after { bottom: 0; right: 0; border-left: 0; border-top: 0; }
+      .brand-word { display: grid; line-height: 1.15; }
+      .brand-word b { font-family: "Marcellus", Georgia, serif; font-weight: 400; font-size: 1.3rem; letter-spacing: 0.42em; color: var(--gold-pale); }
+      .brand-word span { font-size: 0.72rem; letter-spacing: 0.3em; color: var(--ink-faint); text-transform: uppercase; }
+      @media (max-width: 460px) {
+        .brand-mark { width: 48px; height: 48px; }
+        .brand-word b { font-size: 1.08rem; }
+        .brand-word span { display: none; }
+      }
+      .nav-end { display: flex; align-items: center; gap: 16px; }
+      .nav-links { display: none; gap: 4px; }
+      @media (min-width: 880px) { .nav-links { display: flex; } }
+      .nav-links a {
+        color: var(--ink-soft); text-decoration: none; font-size: 0.95rem; font-weight: 500;
+        padding: 8px 12px; border-radius: 999px; min-height: 38px; display: inline-flex; align-items: center;
+        transition: color 0.2s ease, background 0.2s ease;
+      }
+      .nav-links a:hover { color: var(--gold-pale); background: var(--surface-strong); }
+      html[dir="rtl"] .nav-links { direction: rtl; }
+
+      .lang-toggle {
+        display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px;
+        background: rgba(13, 9, 6, 0.55); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+      }
+      .lang-toggle button {
+        border: 0; background: transparent; color: var(--ink-soft); cursor: pointer;
+        font-family: inherit; font-size: 0.92rem; font-weight: 600;
+        padding: 7px 16px; border-radius: 999px; min-height: 38px;
+        transition: background 0.2s ease, color 0.2s ease;
+      }
+      .lang-toggle button[aria-pressed="true"] {
+        background: linear-gradient(135deg, #e9c877, #c79b3f); color: #241806;
+      }
+      .lang-toggle button:not([aria-pressed="true"]):hover { color: var(--gold-pale); }
+
+      /* ---------- Gold dot navigation on the left edge ---------- */
+      .dots {
+        position: fixed; left: 16px; top: 50%; transform: translateY(-50%); z-index: 20;
+        display: grid; gap: 20px; direction: ltr;
+      }
+      .dots a {
+        position: relative; width: 22px; height: 22px; display: grid; place-items: center; text-decoration: none;
+      }
+      .dots a::before {
+        content: ""; width: 9px; height: 9px; border-radius: 50%;
+        border: 1.5px solid var(--gold); background: transparent;
+        transition: background 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+      }
+      .dots a:hover::before, .dots a:focus-visible::before { transform: scale(1.25); }
+      .dots a.active::before {
+        background: var(--gold-bright); border-color: var(--gold-bright);
+        box-shadow: 0 0 12px rgba(242, 217, 140, 0.85);
+      }
+      .dots a span {
+        position: absolute; left: 30px; top: 50%; transform: translateY(-50%) translateX(-4px);
+        white-space: nowrap; font-size: 0.85rem; font-weight: 600; color: var(--gold-pale);
+        background: rgba(16, 11, 6, 0.88); border: 1px solid var(--line-soft);
+        padding: 3px 12px; border-radius: 999px; opacity: 0; pointer-events: none;
+        transition: opacity 0.2s ease, transform 0.2s ease;
+      }
+      .dots a:hover span, .dots a:focus-visible span { opacity: 1; transform: translateY(-50%); }
+      @media (max-width: 640px) { .dots { left: 8px; gap: 16px; } .dots a span { display: none; } }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        min-height: 100svh; display: grid; align-items: center; text-align: center;
+        padding: 128px 0 84px; scroll-margin-top: 0;
+      }
+      .hero .wrap { width: 100%; }
+      .hello { color: var(--gold); font-weight: 600; margin: 0 0 10px; font-size: 1.05rem; letter-spacing: 0.02em; }
+      h1 {
+        margin: 0; font-size: clamp(2.9rem, 10vw, 5.6rem); line-height: 1.18; font-weight: 700;
+        background: linear-gradient(180deg, #fdf3d7 0%, var(--gold-bright) 45%, #b98c34 100%);
+        -webkit-background-clip: text; background-clip: text; color: transparent;
+        filter: drop-shadow(0 4px 26px rgba(217, 180, 91, 0.22));
+      }
+      html[lang="en"] h1 { font-family: "Marcellus", Georgia, serif; font-weight: 400; letter-spacing: 0.02em; }
+      h1 .sub {
+        display: block; margin-top: 10px; font-size: clamp(1.15rem, 3.6vw, 1.7rem); font-weight: 500;
+        letter-spacing: 0.34em; text-transform: uppercase;
+        background: none; -webkit-background-clip: initial; background-clip: initial; color: var(--ink-soft);
+        filter: none;
+      }
+      html[lang="en"] h1 .sub { font-family: "IBM Plex Sans Arabic", sans-serif; letter-spacing: 0.04em; text-transform: none; }
+      .hero-rule {
+        width: 120px; height: 1px; margin: 30px auto 0; border: 0;
+        background: linear-gradient(90deg, transparent, var(--gold), transparent);
+        position: relative; overflow: visible;
+      }
+      .hero-rule::after {
+        content: ""; position: absolute; left: 50%; top: 50%; width: 7px; height: 7px;
+        transform: translate(-50%, -50%) rotate(45deg); background: var(--gold-bright);
+        box-shadow: 0 0 10px rgba(242, 217, 140, 0.9);
+      }
+      .role { font-size: clamp(1.12rem, 3.4vw, 1.4rem); font-weight: 600; margin: 26px auto 10px; max-width: 42rem; color: var(--gold-pale); }
+      .lede { color: var(--ink-soft); margin: 0 auto 34px; max-width: 38rem; }
+      .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px;
+        padding: 11px 30px; border-radius: 999px; font-weight: 700; font-size: 1rem;
+        text-decoration: none; border: 1.5px solid transparent; cursor: pointer; font-family: inherit;
+        transition: transform 0.15s ease, box-shadow 0.2s ease, background 0.2s ease, color 0.2s ease;
+      }
+      .btn:active { transform: scale(0.98); }
+      .btn-primary {
+        background: linear-gradient(135deg, #f0d488, #c79b3f); color: #241806;
+        box-shadow: 0 10px 30px rgba(199, 155, 63, 0.35);
+      }
+      .btn-primary:hover { box-shadow: 0 14px 38px rgba(199, 155, 63, 0.5); }
+      .btn-ghost { border-color: var(--line); color: var(--gold-pale); background: rgba(13, 9, 6, 0.35); }
+      .btn-ghost:hover { border-color: var(--gold); background: var(--surface-strong); }
+      .hero-mail { margin-top: 24px; color: var(--ink-faint); font-size: 0.98rem; }
+      .hero-mail a { font-weight: 600; text-decoration: none; direction: ltr; unicode-bidi: embed; }
+      .hero-mail a:hover { text-decoration: underline; }
+      .scroll-hint { margin-top: 52px; color: var(--ink-faint); font-size: 0.85rem; letter-spacing: 0.14em; }
+      .scroll-hint::after {
+        content: ""; display: block; width: 1px; height: 44px; margin: 10px auto 0;
+        background: linear-gradient(180deg, var(--gold), transparent);
+        animation: hintDrop 2.2s ease-in-out infinite; transform-origin: top;
+      }
+      @keyframes hintDrop { 0%, 100% { transform: scaleY(0.55); opacity: 0.5; } 50% { transform: scaleY(1); opacity: 1; } }
+
+      /* Chips */
+      .strip { border-block: 1px solid var(--line-soft); background: rgba(20, 14, 8, 0.45); }
+      .strip-inner { display: flex; flex-wrap: wrap; gap: 10px; padding-block: 20px; justify-content: center; }
+      .chip {
+        border: 1px solid var(--line-soft); background: var(--surface); color: var(--gold-pale);
+        border-radius: 999px; padding: 6px 18px; font-size: 0.95rem; font-weight: 500;
+      }
+
+      /* ---------- Sections ---------- */
+      section { padding: 84px 0 20px; scroll-margin-top: 70px; }
+      h2 {
+        font-size: clamp(1.9rem, 5.4vw, 2.7rem); margin: 0 0 8px; line-height: 1.3; font-weight: 700;
+        background: linear-gradient(180deg, #fdf3d7, var(--gold-bright) 60%, #c79b3f);
+        -webkit-background-clip: text; background-clip: text; color: transparent;
+      }
+      html[lang="en"] h2 { font-family: "Marcellus", Georgia, serif; font-weight: 400; letter-spacing: 0.02em; }
+      .section-sub { color: var(--ink-soft); margin: 0 0 36px; max-width: 42rem; }
+      .reveal { transform: translateY(22px); transition: transform 0.7s ease; }
+      .reveal.in { transform: none; }
+
+      .about-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+      @media (min-width: 880px) { .about-grid { grid-template-columns: 1.4fr 1fr; gap: 48px; } }
+      .about-grid p { margin: 0 0 16px; color: var(--ink); }
+      .facts {
+        background: var(--surface); border: 1px solid var(--line-soft); border-radius: 20px;
+        padding: 24px 26px; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+      }
+      .facts h3 { margin: 0 0 14px; font-size: 1.08rem; color: var(--gold-bright); }
+      .facts dl { margin: 0; display: grid; gap: 11px; }
+      .facts .row { display: flex; justify-content: space-between; gap: 16px; border-bottom: 1px dashed var(--line-soft); padding-bottom: 9px; }
+      .facts .row:last-child { border-bottom: 0; padding-bottom: 0; }
+      .facts dt { color: var(--ink-faint); flex: none; }
+      .facts dd { margin: 0; font-weight: 600; text-align: end; color: var(--gold-pale); }
+      .facts dd a { text-decoration: none; direction: ltr; unicode-bidi: embed; }
+      .facts dd a:hover { text-decoration: underline; }
+
+      /* Services */
+      .services { border-top: 1px solid var(--line-soft); }
+      .service {
+        display: grid; grid-template-columns: auto 1fr; gap: 6px 22px;
+        padding: 28px 6px; border-bottom: 1px solid var(--line-soft); align-items: baseline;
+        transition: background 0.25s ease;
+      }
+      .service:hover { background: var(--surface); }
+      @media (min-width: 760px) { .service { grid-template-columns: 72px 1fr 1.4fr; padding-inline: 18px; } }
+      .service .num { font-family: "Marcellus", Georgia, serif; font-size: 1.6rem; color: var(--gold); }
+      .service h3 { margin: 0; font-size: 1.28rem; color: var(--gold-pale); }
+      .service p { margin: 0; color: var(--ink-soft); grid-column: 2; }
+      @media (min-width: 760px) { .service p { grid-column: auto; } }
+
+      /* Work */
+      .work-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
+      @media (min-width: 760px) { .work-grid { grid-template-columns: 1fr 1fr; } }
+      .work-card {
+        background: var(--surface); border: 1px solid var(--line-soft); border-radius: 20px;
+        padding: 28px; display: flex; flex-direction: column; gap: 9px;
+        backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+        transition: border-color 0.25s ease, transform 0.25s ease, background 0.25s ease;
+      }
+      .work-card:hover { border-color: var(--line); background: var(--surface-strong); transform: translateY(-3px); }
+      .work-card .tag { color: var(--gold); font-weight: 700; font-size: 0.88rem; letter-spacing: 0.06em; }
+      .work-card h3 { margin: 0; font-size: 1.32rem; line-height: 1.45; color: var(--gold-pale); }
+      .work-card p { margin: 0; color: var(--ink-soft); flex: 1; }
+
+      /* Steps */
+      .steps { display: grid; grid-template-columns: 1fr; gap: 18px; }
+      @media (min-width: 760px) { .steps { grid-template-columns: repeat(3, 1fr); } }
+      .step {
+        background: linear-gradient(160deg, rgba(255, 219, 140, 0.09), rgba(255, 219, 140, 0.02));
+        border: 1px solid var(--line-soft); border-radius: 20px; padding: 28px;
+      }
+      .step .n {
+        width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center;
+        border: 1.5px solid var(--gold); color: var(--gold-bright); font-weight: 700; margin-bottom: 16px;
+        font-family: "Marcellus", Georgia, serif; font-size: 1.1rem;
+        box-shadow: 0 0 18px rgba(217, 180, 91, 0.25) inset;
+      }
+      .step h3 { margin: 0 0 7px; font-size: 1.18rem; color: var(--gold-pale); }
+      .step p { margin: 0; color: var(--ink-soft); font-size: 0.99rem; }
+
+      /* Contact */
+      .contact { padding-bottom: 84px; }
+      .contact-box {
+        background: var(--surface); border: 1px solid var(--line-soft); border-radius: 24px;
+        padding: 30px 24px; box-shadow: var(--shadow);
+        backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+      }
+      @media (min-width: 880px) { .contact-box { padding: 42px 44px; } }
+      .contact-grid { display: grid; grid-template-columns: 1fr; gap: 34px; }
+      @media (min-width: 880px) { .contact-grid { grid-template-columns: 1fr 1.1fr; gap: 48px; } }
+      .big-mail {
+        display: inline-block; font-size: clamp(1.12rem, 4.4vw, 1.55rem); font-weight: 700;
+        color: var(--gold-bright); text-decoration: none; direction: ltr; unicode-bidi: embed;
+        border-bottom: 2px solid var(--gold); padding-bottom: 3px; word-break: break-all;
+      }
+      .big-mail:hover { color: #fdf3d7; }
+      .contact-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+      .btn-small { min-height: 48px; padding: 9px 22px; font-size: 0.96rem; }
+      .social-row { margin-top: 28px; display: grid; gap: 12px; }
+      .social-row a {
+        display: flex; justify-content: space-between; align-items: center; gap: 12px;
+        border: 1px solid var(--line-soft); border-radius: 16px; padding: 13px 18px; min-height: 56px;
+        text-decoration: none; color: var(--gold-pale); font-weight: 600; background: rgba(13, 9, 6, 0.4);
+        transition: border-color 0.2s ease, background 0.2s ease;
+      }
+      .social-row a:hover { border-color: var(--line); background: var(--surface-strong); }
+      .social-row a span.handle { color: var(--ink-soft); font-weight: 500; direction: ltr; unicode-bidi: embed; }
+      form { display: grid; gap: 16px; }
+      label { font-weight: 600; font-size: 0.98rem; display: grid; gap: 7px; color: var(--gold-pale); }
+      input, textarea, select {
+        font: inherit; color: var(--ink); background: rgba(10, 7, 4, 0.6);
+        border: 1px solid var(--line-soft); border-radius: 14px; padding: 12px 16px; width: 100%;
+      }
+      input::placeholder, textarea::placeholder { color: var(--ink-faint); }
+      textarea { min-height: 124px; resize: vertical; }
+      select option { background: #17100a; color: var(--ink); }
+      input:focus, textarea:focus, select:focus { outline: 2px solid var(--gold); outline-offset: 1px; border-color: transparent; }
+      .form-note { color: var(--ink-faint); font-size: 0.9rem; margin: 0; }
+
+      footer { border-top: 1px solid var(--line-soft); padding: 30px 0 38px; color: var(--ink-faint); font-size: 0.95rem; background: rgba(10, 7, 4, 0.5); }
+      .footer-inner { display: flex; flex-wrap: wrap; gap: 10px 24px; justify-content: space-between; align-items: center; }
+      footer a { text-decoration: none; font-weight: 600; direction: ltr; unicode-bidi: embed; }
+      footer a:hover { text-decoration: underline; }
+
+      /* Gold scroll-progress line */
+      #progress {
+        position: fixed; top: 0; left: 0; height: 3px; width: 0; z-index: 40; direction: ltr;
+        background: linear-gradient(90deg, #b98c34, var(--gold-bright), #fff3cf);
+        box-shadow: 0 0 12px rgba(242, 217, 140, 0.7);
+      }
+      /* Social icon buttons */
+      .social-icons { display: flex; gap: 12px; justify-content: center; align-items: center; flex-wrap: wrap; }
+      .social-icons a {
+        width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center;
+        border: 1px solid var(--line); color: var(--gold-bright);
+        background: rgba(13, 9, 6, 0.5); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+        transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+      }
+      .social-icons a svg { width: 22px; height: 22px; }
+      .social-icons a:hover {
+        background: linear-gradient(135deg, #f0d488, #c79b3f); color: #241806;
+        transform: translateY(-3px); box-shadow: 0 12px 26px rgba(199, 155, 63, 0.4);
+      }
+      .hero-socials { margin-top: 26px; display: grid; gap: 12px; justify-items: center; }
+      .hero-socials p { margin: 0; color: var(--ink-faint); font-size: 0.92rem; font-weight: 600; letter-spacing: 0.04em; }
+      .social-row a .who { display: inline-flex; align-items: center; gap: 12px; }
+      .social-row a .who svg { width: 21px; height: 21px; color: var(--gold-bright); flex: none; }
+      .footer-socials { justify-content: flex-start; }
+      .footer-socials a { width: 42px; height: 42px; }
+      .footer-socials a svg { width: 19px; height: 19px; }
+      /* Slow gold sheen travelling across the hero name */
+      h1 {
+        background-size: 100% 220%;
+        animation: goldSheen 7s ease-in-out infinite alternate;
+      }
+      @keyframes goldSheen {
+        from { background-position: 50% 0%; }
+        to { background-position: 50% 100%; }
+      }
+      /* Light sweep on the primary button */
+      .btn-primary { position: relative; overflow: hidden; }
+      .btn-primary::after {
+        content: ""; position: absolute; top: 0; bottom: 0; width: 45%;
+        left: -60%; transform: skewX(-22deg);
+        background: linear-gradient(90deg, transparent, rgba(255, 250, 230, 0.55), transparent);
+        transition: left 0.55s ease; pointer-events: none;
+      }
+      .btn-primary:hover::after { left: 115%; }
+
+      /* Ambient golden glows that drift slowly and shift character per section */
+      #ambient, #ambient2 {
+        position: fixed; inset: -12%; z-index: 0; pointer-events: none;
+        transition: opacity 1.4s ease, filter 1.4s ease;
+      }
+      #ambient {
+        background:
+          radial-gradient(ellipse 46% 36% at 16% 18%, rgba(242, 217, 140, 0.20), transparent 68%),
+          radial-gradient(ellipse 40% 34% at 86% 78%, rgba(199, 155, 63, 0.16), transparent 68%);
+        animation: ambientDrift 30s ease-in-out infinite alternate;
+      }
+      #ambient2 {
+        background:
+          radial-gradient(ellipse 42% 38% at 82% 14%, rgba(255, 226, 160, 0.18), transparent 66%),
+          radial-gradient(ellipse 48% 36% at 12% 86%, rgba(185, 140, 52, 0.15), transparent 68%);
+        opacity: 0.25;
+        animation: ambientDrift2 36s ease-in-out infinite alternate;
+      }
+      @keyframes ambientDrift {
+        from { transform: translate3d(-2.5%, -1.5%, 0) scale(1); }
+        to { transform: translate3d(2.5%, 2%, 0) scale(1.07); }
+      }
+      @keyframes ambientDrift2 {
+        from { transform: translate3d(2%, 1%, 0) scale(1.06); }
+        to { transform: translate3d(-2.5%, -2%, 0) scale(1); }
+      }
+      body[data-section="about"] #ambient { opacity: 0.55; }
+      body[data-section="about"] #ambient2 { opacity: 0.85; }
+      body[data-section="services"] #ambient { opacity: 0.9; filter: brightness(1.18); }
+      body[data-section="services"] #ambient2 { opacity: 0.4; }
+      body[data-section="work"] #ambient { opacity: 0.45; filter: brightness(1.3) saturate(1.25); }
+      body[data-section="work"] #ambient2 { opacity: 1; filter: brightness(1.15); }
+      body[data-section="how"] #ambient { opacity: 0.8; }
+      body[data-section="how"] #ambient2 { opacity: 0.65; filter: saturate(1.3); }
+      body[data-section="contact"] #ambient { opacity: 1; filter: brightness(1.22); }
+      body[data-section="contact"] #ambient2 { opacity: 0.9; }
+      /* Pointer parallax on the golden clouds */
+      body::before {
+        transform: translate3d(calc(var(--px, 0) * -18px), calc(var(--py, 0) * -12px), 0) scale(1.06);
+      }
+      /* Sections rise, un-blur and settle as they enter */
+      .reveal {
+        transform: translateY(38px) scale(0.985);
+        filter: blur(7px);
+        transition: transform 0.95s cubic-bezier(0.22, 0.8, 0.28, 1), filter 0.95s ease;
+      }
+      .reveal.in { transform: none; filter: blur(0); }
+      /* Gold rule sweeps in under each section title */
+      section h2::after {
+        content: ""; display: block; width: 104px; height: 3px; margin-top: 16px; border-radius: 3px;
+        background: linear-gradient(90deg, var(--gold-bright), rgba(217, 180, 91, 0));
+        transform: scaleX(0); transform-origin: right center;
+        transition: transform 1.1s cubic-bezier(0.22, 0.8, 0.28, 1) 0.25s;
+      }
+      html[dir="ltr"] section h2::after {
+        background: linear-gradient(90deg, rgba(217, 180, 91, 0), var(--gold-bright));
+        transform-origin: left center;
+      }
+      .reveal.in h2::after { transform: scaleX(1); }
+      /* Chips lift and light up */
+      .chip { transition: transform 0.22s ease, border-color 0.22s ease, background 0.22s ease, box-shadow 0.22s ease; }
+      .chip:hover {
+        transform: translateY(-3px); border-color: var(--gold); background: var(--surface-strong);
+        box-shadow: 0 10px 22px rgba(0, 0, 0, 0.35), 0 0 14px rgba(217, 180, 91, 0.18);
+      }
+      /* Cards: 3D tilt is driven from JS; give them depth + a travelling sheen */
+      .work-card, .step, .facts { will-change: transform; }
+      .work-card, .step { position: relative; overflow: hidden; }
+      .work-card::before, .step::before {
+        content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0;
+        background: radial-gradient(420px circle at var(--gx, 50%) var(--gy, 50%), rgba(242, 217, 140, 0.14), transparent 62%);
+        transition: opacity 0.35s ease;
+      }
+      .work-card:hover::before, .step:hover::before { opacity: 1; }
+      .service { transition: background 0.25s ease, padding-inline-start 0.25s ease; }
+      .service:hover .num { text-shadow: 0 0 18px rgba(242, 217, 140, 0.85); }
+      .service .num { transition: text-shadow 0.25s ease, transform 0.25s ease; }
+      .service:hover .num { transform: scale(1.12); }
+      /* Active dot breathes with a gold ring; tapped dot pops */
+      .dots a.active::after {
+        content: ""; position: absolute; inset: 1px; border-radius: 50%;
+        border: 1px solid rgba(242, 217, 140, 0.75);
+        animation: dotPulse 2.4s ease-out infinite;
+      }
+      @keyframes dotPulse {
+        0% { transform: scale(0.55); opacity: 0.9; }
+        70% { transform: scale(1.25); opacity: 0; }
+        100% { transform: scale(1.25); opacity: 0; }
+      }
+      .dots a.pop::before { transform: scale(1.7); }
+      /* Tap ripple on buttons */
+      .btn { position: relative; overflow: hidden; }
+      .btn .ripple {
+        position: absolute; border-radius: 50%; pointer-events: none;
+        background: rgba(255, 248, 225, 0.5); transform: scale(0);
+        animation: rippleOut 0.65s ease-out forwards;
+      }
+      @keyframes rippleOut { to { transform: scale(2.6); opacity: 0; } }
+      .hero .wrap { will-change: transform, opacity; }
+
+      .toast {
+        position: fixed; inset-inline: 0; bottom: calc(18px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        display: flex; justify-content: center; pointer-events: none; z-index: 30;
+        opacity: 0; transform: translateY(8px); transition: opacity 0.25s ease, transform 0.25s ease;
+        padding-inline: 20px;
+      }
+      .toast.show { opacity: 1; transform: none; }
+      .toast span {
+        background: linear-gradient(135deg, #f0d488, #c79b3f); color: #241806;
+        padding: 11px 24px; border-radius: 999px; font-weight: 700; box-shadow: var(--shadow); text-align: center;
+      }
+
+      /* ============================================================
+         Full-screen sections, each with its OWN moving golden
+         background + strong entrance motion (touch-first)
+         ============================================================ */
+      html { scroll-snap-type: y proximity; }
+      .hero, section { scroll-snap-align: start; }
+      .hero { position: relative; overflow: hidden; isolation: isolate; }
+      section {
+        position: relative; overflow: hidden; isolation: isolate;
+        min-height: 100svh; display: flex; align-items: center;
+        padding: 118px 0 104px;
+        background-size: 190% 190%;
+        animation: secFlow 17s ease-in-out infinite alternate;
+      }
+      section > .wrap, .hero > .wrap { position: relative; z-index: 2; width: 100%; }
+      @keyframes secFlow { from { background-position: 0% 0%; } to { background-position: 100% 100%; } }
+      /* Distinct tint per section */
+      #about    { background-image: linear-gradient(135deg, rgba(133,78,20,.42), rgba(18,11,5,.06) 52%, rgba(74,42,12,.36)); }
+      #services { background-image: linear-gradient(205deg, rgba(158,110,30,.38), rgba(18,11,5,.05) 50%, rgba(96,58,16,.34)); }
+      #work     { background-image: linear-gradient(160deg, rgba(102,54,15,.46), rgba(16,10,5,.06) 48%, rgba(172,118,36,.30)); }
+      #how      { background-image: linear-gradient(118deg, rgba(140,90,28,.34), rgba(18,11,5,.05) 55%, rgba(84,48,14,.38)); }
+      #contact  { background-image: radial-gradient(ellipse 85% 62% at 50% 108%, rgba(232,190,96,.40), transparent 66%), linear-gradient(180deg, rgba(70,42,13,.30), rgba(18,11,5,.06) 55%); padding-bottom: 118px; }
+      /* Animated gold edge sweeping across the top of every section */
+      section::after {
+        content: ""; position: absolute; top: 0; left: 0; right: 0; height: 2px; z-index: 3;
+        background: linear-gradient(90deg, transparent, rgba(242,217,140,.95), transparent);
+        background-size: 55% 100%; background-repeat: no-repeat;
+        animation: edgeSweep 5.2s ease-in-out infinite;
+      }
+      @keyframes edgeSweep { 0% { background-position: -60% 0; } 100% { background-position: 165% 0; } }
+
+      /* Per-section animated background layer (parallaxed from JS via --par) */
+      .bgfx {
+        position: absolute; inset: -14% -8%; z-index: 1; pointer-events: none; overflow: hidden;
+        transform: translate3d(0, var(--par, 0px), 0); will-change: transform;
+      }
+      .bgfx::before, .bgfx::after { content: ""; position: absolute; pointer-events: none; }
+      /* HERO — rotating golden rays + floating orbs */
+      .hero .bgfx::before {
+        width: 150vmax; height: 150vmax; left: 50%; top: 44%; margin: -75vmax 0 0 -75vmax;
+        background: repeating-conic-gradient(from 0deg, rgba(242,217,140,.15) 0deg 5deg, transparent 5deg 17deg);
+        -webkit-mask-image: radial-gradient(circle, #000 0%, transparent 62%);
+        mask-image: radial-gradient(circle, #000 0%, transparent 62%);
+        animation: spinSlow 52s linear infinite;
+      }
+      .hero .bgfx::after {
+        inset: 0;
+        background:
+          radial-gradient(circle 34vmin at 14% 22%, rgba(255,226,160,.34), transparent 68%),
+          radial-gradient(circle 40vmin at 88% 30%, rgba(232,190,96,.30), transparent 68%),
+          radial-gradient(circle 30vmin at 72% 88%, rgba(199,155,63,.28), transparent 68%);
+        animation: orbFloat 9s ease-in-out infinite alternate;
+      }
+      @keyframes spinSlow { to { transform: rotate(360deg); } }
+      @keyframes orbFloat {
+        from { transform: translate3d(-2.5%, -1.5%, 0) scale(1); opacity: .75; }
+        to   { transform: translate3d(2.5%, 2.5%, 0) scale(1.13); opacity: 1; }
+      }
+      /* ABOUT — huge rotating dashed ring + flowing diagonal silk */
+      #about .bgfx::before {
+        width: 78vmin; height: 78vmin; right: -22vmin; top: 6%;
+        border: 2px dashed rgba(242,217,140,.42); border-radius: 50%;
+        box-shadow: inset 0 0 0 26px rgba(217,180,91,.05), 0 0 70px rgba(217,180,91,.14);
+        animation: spinSlow 64s linear infinite;
+      }
+      #about .bgfx::after {
+        inset: 0;
+        background: repeating-linear-gradient(115deg, rgba(242,217,140,.10) 0 34px, transparent 34px 96px);
+        background-size: 220% 220%;
+        -webkit-mask-image: linear-gradient(180deg, transparent, #000 30%, #000 72%, transparent);
+        mask-image: linear-gradient(180deg, transparent, #000 30%, #000 72%, transparent);
+        animation: silkFlow 13s linear infinite;
+      }
+      @keyframes silkFlow { from { background-position: 0 0; } to { background-position: 220% 0; } }
+      /* SERVICES — vertical beams of light travelling sideways */
+      #services .bgfx::before {
+        inset: -6% -30%;
+        background: repeating-linear-gradient(90deg, transparent 0 92px, rgba(242,217,140,.17) 92px 116px, transparent 116px 196px);
+        -webkit-mask-image: linear-gradient(180deg, transparent, #000 26%, #000 74%, transparent);
+        mask-image: linear-gradient(180deg, transparent, #000 26%, #000 74%, transparent);
+        animation: beamsMove 7.5s linear infinite;
+      }
+      @keyframes beamsMove { from { transform: translateX(0); } to { transform: translateX(196px); } }
+      #services .bgfx::after {
+        width: 64vmin; height: 64vmin; left: -18vmin; bottom: -14vmin; border-radius: 50%;
+        background: radial-gradient(circle, rgba(255,226,160,.34), transparent 66%);
+        animation: haloPulse 6.5s ease-in-out infinite alternate;
+      }
+      @keyframes haloPulse { from { transform: scale(.86); opacity: .65; } to { transform: scale(1.16); opacity: 1; } }
+      /* WORK — shimmering diamond lattice + roaming orb */
+      #work .bgfx::before {
+        inset: 0;
+        background:
+          repeating-linear-gradient(45deg, rgba(242,217,140,.11) 0 2px, transparent 2px 54px),
+          repeating-linear-gradient(-45deg, rgba(242,217,140,.11) 0 2px, transparent 2px 54px);
+        -webkit-mask-image: radial-gradient(ellipse 92% 80% at 50% 45%, #000 30%, transparent 92%);
+        mask-image: radial-gradient(ellipse 92% 80% at 50% 45%, #000 30%, transparent 92%);
+        animation: latticeShimmer 6s ease-in-out infinite alternate;
+      }
+      @keyframes latticeShimmer { from { opacity: .35; } to { opacity: 1; } }
+      #work .bgfx::after {
+        width: 58vmin; height: 58vmin; right: -10vmin; top: -8vmin; border-radius: 50%;
+        background: radial-gradient(circle, rgba(255,226,160,.36), transparent 66%);
+        animation: roamOrb 12s ease-in-out infinite alternate;
+      }
+      @keyframes roamOrb {
+        from { transform: translate3d(0, 0, 0) scale(1); }
+        to   { transform: translate3d(-34vw, 42vh, 0) scale(1.25); }
+      }
+      /* HOW — expanding concentric rings */
+      #how .bgfx::before {
+        inset: -20%;
+        background: repeating-radial-gradient(circle at 76% 30%, transparent 0 48px, rgba(242,217,140,.20) 48px 51px);
+        -webkit-mask-image: radial-gradient(circle at 76% 30%, #000 0%, transparent 72%);
+        mask-image: radial-gradient(circle at 76% 30%, #000 0%, transparent 72%);
+        transform-origin: 76% 30%;
+        animation: ringsExpand 8s ease-in-out infinite alternate;
+      }
+      @keyframes ringsExpand { from { transform: scale(.92); opacity: .55; } to { transform: scale(1.14); opacity: 1; } }
+      #how .bgfx::after {
+        width: 56vmin; height: 56vmin; left: -16vmin; bottom: 2%; border-radius: 50%;
+        background: radial-gradient(circle, rgba(232,190,96,.32), transparent 66%);
+        animation: orbFloat 10s ease-in-out infinite alternate-reverse;
+      }
+      /* CONTACT — sunrise halo + rays fanning from below */
+      #contact .bgfx::before {
+        width: 150vmax; height: 150vmax; left: 50%; top: 112%; margin: -75vmax 0 0 -75vmax;
+        background: repeating-conic-gradient(from 0deg, rgba(242,217,140,.16) 0deg 4deg, transparent 4deg 15deg);
+        -webkit-mask-image: radial-gradient(circle, #000 0%, transparent 58%);
+        mask-image: radial-gradient(circle, #000 0%, transparent 58%);
+        animation: spinSlow 58s linear infinite reverse;
+      }
+      #contact .bgfx::after {
+        width: 92vmin; height: 92vmin; left: 50%; bottom: -46vmin; margin-left: -46vmin; border-radius: 50%;
+        background: radial-gradient(circle, rgba(255,232,175,.44), rgba(217,180,91,.16) 48%, transparent 68%);
+        animation: haloPulse 5.5s ease-in-out infinite alternate;
+      }
+
+      /* Giant ghost section numbers, parallaxed, alternating sides */
+      .ghost-num {
+        position: absolute; z-index: 1; top: 44px; inset-inline-end: 1%;
+        font-family: "Marcellus", Georgia, serif; line-height: 1;
+        font-size: clamp(7.5rem, 27vw, 16rem);
+        color: rgba(242,217,140,.07);
+        -webkit-text-stroke: 1.5px rgba(217,180,91,.34);
+        pointer-events: none; user-select: none;
+        transform: translate3d(0, calc(var(--par, 0px) * 1.8), 0); will-change: transform;
+      }
+      section:nth-of-type(even) .ghost-num { inset-inline-end: auto; inset-inline-start: 1%; }
+      .hero .ghost-num { font-size: clamp(5.5rem, 20vw, 11rem); top: 84px; letter-spacing: .06em; }
+      h2 { font-size: clamp(2.5rem, 8vw, 3.8rem); }
+      .section-sub { font-size: 1.1rem; }
+
+      /* Strong entrance: rise + scale + un-blur, replayed on every pass */
+      .reveal {
+        opacity: 0; transform: translateY(66px) scale(.962); filter: blur(10px);
+        transition: opacity .95s ease, transform 1s cubic-bezier(.2,.85,.25,1), filter .95s ease;
+      }
+      .reveal.in { opacity: 1; transform: none; filter: blur(0); }
+      /* Hero choreography on load */
+      @keyframes heroUp {
+        from { opacity: 0; transform: translateY(50px); filter: blur(9px); }
+        to   { opacity: 1; transform: none; filter: blur(0); }
+      }
+      .hero .hello { animation: heroUp .9s .05s cubic-bezier(.2,.85,.25,1) both; }
+      .hero h1 { animation: goldSheen 7s ease-in-out infinite alternate, heroUp 1.05s .18s cubic-bezier(.2,.85,.25,1) both; }
+      .hero .hero-rule { animation: heroUp .9s .38s cubic-bezier(.2,.85,.25,1) both; }
+      .hero .role { animation: heroUp .9s .5s cubic-bezier(.2,.85,.25,1) both; }
+      .hero .lede { animation: heroUp .9s .62s cubic-bezier(.2,.85,.25,1) both; }
+      .hero .hero-actions { animation: heroUp .9s .74s cubic-bezier(.2,.85,.25,1) both; }
+      .hero .hero-mail { animation: heroUp .9s .86s cubic-bezier(.2,.85,.25,1) both; }
+      .hero .hero-socials { animation: heroUp .9s .98s cubic-bezier(.2,.85,.25,1) both; }
+      .scroll-hint { animation: hintBounce 1.8s ease-in-out infinite; }
+      @keyframes hintBounce { 0%,100% { transform: translateY(0); opacity: .75; } 50% { transform: translateY(9px); opacity: 1; } }
+
+      /* Skills strip becomes an endless golden marquee */
+      .strip { overflow: hidden; position: relative; z-index: 2; }
+      .strip-inner { display: block; padding-block: 18px; overflow: hidden;
+        -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+        mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
+      .marquee-track { display: flex; width: max-content; direction: ltr; animation: marqueeMove 24s linear infinite; }
+      .marquee-group { display: flex; gap: 12px; padding-inline-end: 12px; }
+      .chip { white-space: nowrap; font-size: 1.02rem; padding: 9px 24px; }
+      @keyframes marqueeMove { to { transform: translateX(-50%); } }
+
+      /* Living cards: travelling sheen + breathing gold glow (no hover needed) */
+      .work-card::after, .step::after {
+        content: ""; position: absolute; top: 0; bottom: 0; width: 46%; left: -65%;
+        transform: skewX(-20deg); pointer-events: none;
+        background: linear-gradient(90deg, transparent, rgba(255,240,200,.17), transparent);
+        animation: cardSheen 5.6s ease-in-out infinite;
+      }
+      .work-card:nth-child(2)::after, .step:nth-child(2)::after { animation-delay: 1.4s; }
+      .work-card:nth-child(3)::after, .step:nth-child(3)::after { animation-delay: 2.8s; }
+      .work-card:nth-child(4)::after { animation-delay: 4.2s; }
+      @keyframes cardSheen { 0%, 55% { left: -65%; } 88%, 100% { left: 125%; } }
+      .work-card, .step, .facts { animation: cardGlow 6s ease-in-out infinite alternate; }
+      .work-card:nth-child(2), .step:nth-child(2) { animation-delay: 1.5s; }
+      .work-card:nth-child(3), .step:nth-child(3) { animation-delay: 3s; }
+      .work-card:nth-child(4) { animation-delay: 4.5s; }
+      @keyframes cardGlow {
+        from { box-shadow: 0 10px 34px rgba(0,0,0,.42), 0 0 0 rgba(217,180,91,0); border-color: rgba(217,180,91,.16); }
+        to   { box-shadow: 0 16px 44px rgba(0,0,0,.5), 0 0 26px rgba(217,180,91,.20); border-color: rgba(217,180,91,.42); }
+      }
+      .service { position: relative; overflow: hidden; }
+      .service::after {
+        content: ""; position: absolute; top: 0; bottom: 0; width: 40%; left: -55%;
+        transform: skewX(-20deg); pointer-events: none;
+        background: linear-gradient(90deg, transparent, rgba(255,240,200,.10), transparent);
+        animation: cardSheen 7s ease-in-out infinite;
+      }
+      .service:nth-child(2)::after { animation-delay: 1.4s; }
+      .service:nth-child(3)::after { animation-delay: 2.8s; }
+      .service:nth-child(4)::after { animation-delay: 4.2s; }
+      .service:nth-child(5)::after { animation-delay: 5.6s; }
+      .service .num { animation: numPulse 3.4s ease-in-out infinite alternate; }
+      @keyframes numPulse {
+        from { text-shadow: 0 0 2px rgba(242,217,140,.25); transform: scale(1); }
+        to   { text-shadow: 0 0 22px rgba(242,217,140,.95); transform: scale(1.14); }
+      }
+      /* Creative offsets on wide screens */
+      @media (min-width: 760px) {
+        .work-grid .work-card:nth-child(even) { margin-top: 34px; }
+        .steps .step:nth-child(2) { margin-top: 30px; }
+        .steps .step:nth-child(3) { margin-top: 60px; }
+        .services .service:nth-child(even) { padding-inline-start: 64px; }
+      }
+      /* Floating social icons on touch devices */
+      @media (hover: none) {
+        .social-icons a { animation: iconFloat 3.6s ease-in-out infinite alternate; }
+        .social-icons a:nth-child(2) { animation-delay: 1.2s; }
+        .social-icons a:nth-child(3) { animation-delay: 2.4s; }
+      }
+      @keyframes iconFloat {
+        from { transform: translateY(0); box-shadow: 0 6px 18px rgba(0,0,0,.4); }
+        to   { transform: translateY(-7px); box-shadow: 0 14px 28px rgba(199,155,63,.38); }
+      }
+      /* Bigger, clearer side dots */
+      .dots { gap: 18px; }
+      .dots a { width: 28px; height: 28px; }
+      .dots a::before { width: 11px; height: 11px; }
+      .dots a.active::before { transform: scale(1.35); }
+
+      /* Fixed section badge: 02 / 06 — أعمل شنو, pulses on every change */
+      #secBadge {
+        position: fixed; left: 16px; z-index: 25; direction: ltr;
+        bottom: calc(14px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        display: flex; align-items: center; gap: 10px;
+        background: rgba(16,11,6,.74); border: 1px solid var(--line);
+        border-radius: 999px; padding: 8px 18px;
+        backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+        box-shadow: 0 12px 32px rgba(0,0,0,.5); pointer-events: none;
+      }
+      #secBadge b { font-family: "Marcellus", Georgia, serif; font-weight: 400; color: var(--gold-bright); letter-spacing: .14em; font-size: .95rem; }
+      #secBadge span { color: var(--gold-pale); font-weight: 700; font-size: .95rem; }
+      #secBadge.pulse { animation: badgePulse .65s cubic-bezier(.2,.85,.25,1); }
+      @keyframes badgePulse { 0% { transform: scale(1); } 35% { transform: scale(1.1); box-shadow: 0 0 30px rgba(242,217,140,.55); } 100% { transform: scale(1); } }
+      /* Golden ring bursting from every tap / click */
+      .tap-ring {
+        position: fixed; z-index: 35; width: 18px; height: 18px; margin: -9px 0 0 -9px;
+        border: 2px solid rgba(242,217,140,.95); border-radius: 50%; pointer-events: none;
+        box-shadow: 0 0 22px rgba(242,217,140,.65), inset 0 0 14px rgba(242,217,140,.45);
+        animation: tapRing .85s cubic-bezier(.2,.8,.3,1) forwards;
+      }
+      @keyframes tapRing {
+        from { transform: scale(.4); opacity: 1; }
+        to   { transform: scale(7.5); opacity: 0; }
+      }
+      /* Ambient wash shifts much more visibly between sections */
+      body[data-section="about"] #ambient { opacity: .4; filter: brightness(.92) saturate(1.35); }
+      body[data-section="about"] #ambient2 { opacity: 1; filter: brightness(1.28); }
+      body[data-section="services"] #ambient { opacity: 1; filter: brightness(1.38) saturate(1.2); }
+      body[data-section="services"] #ambient2 { opacity: .3; }
+      body[data-section="work"] #ambient { opacity: .3; filter: brightness(1.5) saturate(1.5); }
+      body[data-section="work"] #ambient2 { opacity: 1; filter: brightness(1.34) saturate(1.3); }
+      body[data-section="how"] #ambient { opacity: .95; filter: brightness(1.16); }
+      body[data-section="how"] #ambient2 { opacity: .8; filter: saturate(1.55) brightness(1.2); }
+      body[data-section="contact"] #ambient { opacity: 1; filter: brightness(1.46); }
+      body[data-section="contact"] #ambient2 { opacity: 1; filter: brightness(1.3); }
+      /* Badge appears once you leave the hero, so it never covers the social icons */
+      #secBadge { transition: opacity .45s ease, transform .45s ease; }
+      body[data-section="top"] #secBadge, body:not([data-section]) #secBadge {
+        opacity: 0; transform: translateY(18px);
+      }
+      @media (max-width: 640px) {
+        .hero { padding: 104px 0 58px; }
+        .lede { margin-bottom: 24px; }
+        .hero-mail { margin-top: 18px; }
+        .hero-socials { margin-top: 18px; }
+        .scroll-hint { margin-top: 30px; }
+        #secBadge { left: 12px; padding: 7px 14px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .reveal { opacity: 1 !important; }
+        html { scroll-snap-type: none; }
+      }
+
+      /* ===== Smoothness pass: transform/opacity only, cheap on phones ===== */
+      html { scroll-snap-type: none; }
+      section, .hero { contain: paint; }
+      section { animation: none; }
+      #progress { width: 100%; transform: scaleX(0); transform-origin: 0 50%; will-change: transform; }
+      .reveal { filter: none; transform: translateY(44px) scale(.975);
+        transition: opacity .8s ease, transform .85s cubic-bezier(.2,.85,.25,1); }
+      .reveal.in { filter: none; }
+      @keyframes heroUp { from { opacity: 0; transform: translateY(42px); } to { opacity: 1; transform: none; } }
+      h1 { filter: none; }
+      #ambient, #ambient2 { transition: opacity 1.2s ease; }
+      body[data-section] #ambient, body[data-section] #ambient2 { filter: none; }
+      .work-card::after, .step::after, .service::after {
+        left: 0; animation-name: cardSheenT; transform: translateX(-170%) skewX(-20deg); }
+      @keyframes cardSheenT {
+        0%, 55% { transform: translateX(-170%) skewX(-20deg); }
+        88%, 100% { transform: translateX(290%) skewX(-20deg); } }
+      .btn-primary::after { left: 0; transform: translateX(-170%) skewX(-22deg); transition: transform .55s ease; }
+      .btn-primary:hover::after { left: 0; transform: translateX(290%) skewX(-22deg); }
+      section::after { width: 55%; right: auto; background-size: 100% 100%;
+        transform: translateX(-110%); animation: edgeSlide 5.2s ease-in-out infinite; }
+      @keyframes edgeSlide { 0% { transform: translateX(-110%); } 100% { transform: translateX(290%); } }
+      #about .bgfx::after { inset: -5% -30%; background-size: auto; animation: silkSlide 9s ease-in-out infinite alternate; }
+      @keyframes silkSlide { from { transform: translateX(-48px); } to { transform: translateX(48px); } }
+      .work-card, .step, .facts { animation: none; will-change: auto;
+        box-shadow: 0 14px 40px rgba(0,0,0,.46), 0 0 18px rgba(217,180,91,.12); }
+      .bgfx, .ghost-num, .hero .wrap { will-change: auto; }
+      @keyframes numPulse { from { transform: scale(1); } to { transform: scale(1.14); } }
+      @keyframes iconFloat { from { transform: translateY(0); } to { transform: translateY(-7px); } }
+      .marquee-track { will-change: transform; }
+      /* Nothing animates while its section is off-screen (JS adds .live nearby) */
+      section:not(.live) .bgfx::before, section:not(.live) .bgfx::after, section:not(.live)::after,
+      section:not(.live) .work-card::after, section:not(.live) .step::after,
+      section:not(.live) .service::after, section:not(.live) .service .num,
+      .hero:not(.live) .bgfx::before, .hero:not(.live) .bgfx::after,
+      .hero:not(.live) .social-icons a, .strip:not(.live) .marquee-track {
+        animation-play-state: paused; }
+      @media (max-width: 900px), (hover: none) {
+        .nav.scrolled, .lang-toggle, .facts, .work-card, .contact-box, .social-icons a, #secBadge {
+          backdrop-filter: none; -webkit-backdrop-filter: none; }
+        .nav.scrolled { background: rgba(10,7,4,.94); }
+        .lang-toggle { background: rgba(13,9,6,.88); }
+        .facts, .work-card { background: rgba(32,22,11,.72); }
+        .contact-box { background: rgba(28,19,10,.78); }
+        .social-icons a { background: rgba(13,9,6,.78); }
+        #secBadge { background: rgba(16,11,6,.92); }
+        #ambient2 { display: none; }
+        .hero h1 { animation: heroUp 1.05s .18s cubic-bezier(.2,.85,.25,1) both; }
+        .hero .bgfx::before, #contact .bgfx::before {
+          width: 118vmax; height: 118vmax; margin: -59vmax 0 0 -59vmax; }
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="dust" aria-hidden="true"></canvas>
+    <div id="progress" aria-hidden="true"></div>
+    <div id="ambient" aria-hidden="true"></div>
+    <div id="ambient2" aria-hidden="true"></div>
+
+    <header class="nav" id="siteNav">
+      <div class="nav-inner">
+        <a class="brand" href="#top" aria-label="Mohieldin Azyi — MA AZYI">
+          <span class="brand-mark"><i aria-hidden="true"></i><img src="data:image/jpeg;base64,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" alt="Mohieldin Azyi — محي الدين عزي" width="56" height="56" /></span>
+          <span class="brand-word"><b>AZYI</b><span>Mohieldin</span></span>
+        </a>
+        <div class="nav-end">
+          <nav class="nav-links" aria-label="Sections">
+            <a href="#about" data-i18n="nav_about">عنّي</a>
+            <a href="#services" data-i18n="nav_services">أعمل شنو</a>
+            <a href="#work" data-i18n="nav_work">أعمالي</a>
+            <a href="#contact" data-i18n="nav_contact">تواصل معي</a>
+          </nav>
+          <div class="lang-toggle" role="group" aria-label="اللغة / Language">
+            <button type="button" id="langAr" aria-pressed="true">العربية</button>
+            <button type="button" id="langEn" aria-pressed="false">English</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <nav class="dots" aria-label="Sections">
+      <a href="#top" data-dot="top" class="active"><span data-i18n="dot_home">الرئيسية</span></a>
+      <a href="#about" data-dot="about"><span data-i18n="nav_about">عنّي</span></a>
+      <a href="#services" data-dot="services"><span data-i18n="nav_services">أعمل شنو</span></a>
+      <a href="#work" data-dot="work"><span data-i18n="nav_work">أعمالي</span></a>
+      <a href="#how" data-dot="how"><span data-i18n="dot_how">كيف نشتغل</span></a>
+      <a href="#contact" data-dot="contact"><span data-i18n="nav_contact">تواصل معي</span></a>
+    </nav>
+
+    <div class="page">
+      <main id="top">
+        <div class="hero">
+          <div class="bgfx" aria-hidden="true"></div>
+          <span class="ghost-num" aria-hidden="true">MA</span>
+          <div class="wrap">
+            <p class="hello" data-i18n="hero_hello">أهلاً بيك، أنا</p>
+            <h1><span data-i18n="hero_name">محي الدين عزي</span><span class="sub latin" data-i18n="hero_name_sub">Mohieldin Azyi</span></h1>
+            <hr class="hero-rule" aria-hidden="true" />
+            <p class="role" data-i18n="hero_role">صانع محتوى رقمي ومصمم، أتعلم الذكاء الاصطناعي بالإنشاء والتجربة.</p>
+            <p class="lede" data-i18n="hero_lede">أصنع فيديوهات وتصاميم وإعلانات قصيرة بروح سودانية، وأوظّف أدوات الذكاء الاصطناعي في الصورة والصوت والكتابة — من الفكرة الأولى لحد ما العمل يطلع للناس.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#contact" data-i18n="hero_cta">اطلب شغل أو تعاون</a>
+              <a class="btn btn-ghost" href="https://www.tiktok.com/@mohieldin.azyi" target="_blank" rel="noopener" data-i18n="hero_tiktok">تابعني على TikTok</a>
+            </div>
+            <p class="hero-mail"><span data-i18n="hero_mail_label">للتواصل المباشر:</span> <a href="mailto:info@mohieldinazyi.com">info@mohieldinazyi.com</a></p>
+            <div class="hero-socials">
+              <p data-i18n="follow_me">تابعني على منصاتي</p>
+              <div class="social-icons">
+                <a href="https://facebook.com/Mohieldin.Azyi" target="_blank" rel="noopener" aria-label="Facebook — Mohieldin Azyi"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a>
+                <a href="https://instagram.com/mohieldin.azyi" target="_blank" rel="noopener" aria-label="Instagram — @mohieldin.azyi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+                <a href="https://www.tiktok.com/@mohieldin.azyi" target="_blank" rel="noopener" aria-label="TikTok — @mohieldin.azyi"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 3c.4 2 1.8 3.6 3.9 3.9v3c-1.5 0-2.9-.5-3.9-1.3v6.1c0 3.4-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.2 15c0-3.2 2.6-5.7 5.9-5.5v3.1c-1.5-.3-2.9.8-2.9 2.4 0 1.4 1.1 2.5 2.5 2.5 1.6 0 2.7-1.2 2.7-3V3h3.2z"/></svg></a>
+              </div>
+            </div>
+            <p class="scroll-hint" data-i18n="scroll_hint">مرّر لأسفل</p>
+          </div>
+        </div>
+
+        <div class="strip">
+          <div class="strip-inner"><div class="marquee-track"><div class="marquee-group"><span class="chip" data-i18n="chip1">صناعة محتوى فيديو</span><span class="chip" data-i18n="chip2">تصميم</span><span class="chip" data-i18n="chip3">إعلانات قصيرة</span><span class="chip" data-i18n="chip4">محتوى بالذكاء الاصطناعي</span><span class="chip" data-i18n="chip5">أغاني وموسيقى</span><span class="chip" data-i18n="chip6">كتابة ومقالات</span></div><div class="marquee-group" aria-hidden="true"><span class="chip" data-i18n="chip1">صناعة محتوى فيديو</span><span class="chip" data-i18n="chip2">تصميم</span><span class="chip" data-i18n="chip3">إعلانات قصيرة</span><span class="chip" data-i18n="chip4">محتوى بالذكاء الاصطناعي</span><span class="chip" data-i18n="chip5">أغاني وموسيقى</span><span class="chip" data-i18n="chip6">كتابة ومقالات</span></div></div></div>
+        </div>
+
+        <section id="about">
+          <div class="bgfx" aria-hidden="true"></div>
+          <span class="ghost-num" aria-hidden="true">01</span>
+          <div class="wrap">
+            <div class="reveal">
+              <h2 data-i18n="about_h">عنّي</h2>
+              <p class="section-sub" data-i18n="about_sub">أتعلم بصناعة الأشياء نفسها: كل مشروع تجربة جديدة، وكل تجربة خطوة لقدّام.</p>
+            </div>
+            <div class="about-grid">
+              <div class="reveal">
+                <p data-i18n="about_p1">أنا محي الدين عزي، صانع محتوى رقمي ومصمم. شغلي يدور حول الفيديو والتصميم والذكاء الاصطناعي: أصوّر وأمنتج، أصمّم الهويات والمنشورات، وأجرّب أدوات الذكاء الاصطناعي في توليد الصور والمشاهد والأغاني والكتابة.</p>
+                <p data-i18n="about_p2">يهمني إن المحتوى يكون قريب من الناس وبلهجتهم وروحهم، خصوصاً المحتوى السوداني: كلمات مفهومة، صوت واضح، وصورة نظيفة بدون تشويه. وإذا عندك منتج أو فكرة أو صفحة داير تطوّرها، أقدر أساعدك تطلعها بشكل يليق بيها.</p>
+              </div>
+              <div class="facts">
+                <h3 data-i18n="facts_h">بطاقة سريعة</h3>
+                <dl>
+                  <div class="row"><dt data-i18n="fact_name_l">الاسم</dt><dd>Mohieldin Azyi</dd></div>
+                  <div class="row"><dt data-i18n="fact_field_l">المجال</dt><dd data-i18n="fact_field_v">محتوى رقمي وتصميم وذكاء اصطناعي</dd></div>
+                  <div class="row"><dt data-i18n="fact_site_l">الموقع</dt><dd><a href="https://mohieldinazyi.com">mohieldinazyi.com</a></dd></div>
+                  <div class="row"><dt data-i18n="fact_mail_l">البريد</dt><dd><a href="mailto:info@mohieldinazyi.com">info@mohieldinazyi.com</a></dd></div>
+                  <div class="row"><dt>Facebook</dt><dd><a href="https://facebook.com/Mohieldin.Azyi" target="_blank" rel="noopener">Mohieldin.Azyi</a></dd></div>
+                  <div class="row"><dt>Instagram</dt><dd><a href="https://instagram.com/mohieldin.azyi" target="_blank" rel="noopener">@mohieldin.azyi</a></dd></div>
+                  <div class="row"><dt>TikTok</dt><dd><a href="https://www.tiktok.com/@mohieldin.azyi" target="_blank" rel="noopener">@mohieldin.azyi</a></dd></div>
+                </dl>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="services">
+          <div class="bgfx" aria-hidden="true"></div>
+          <span class="ghost-num" aria-hidden="true">02</span>
+          <div class="wrap">
+            <div class="reveal">
+              <h2 data-i18n="services_h">أعمل شنو؟</h2>
+              <p class="section-sub" data-i18n="services_sub">خدمات أقدر أنفذها لك من الفكرة لحد التسليم.</p>
+            </div>
+            <div class="services">
+              <div class="service reveal">
+                <span class="num">01</span>
+                <h3 data-i18n="s1_h">فيديو ومحتوى اجتماعي</h3>
+                <p data-i18n="s1_p">ريلز وفيديوهات قصيرة لصفحاتك: فكرة، تصوير أو توليد مشاهد، مونتاج، تعليق وكلمات على الشاشة بلهجة قريبة من جمهورك.</p>
+              </div>
+              <div class="service reveal">
+                <span class="num">02</span>
+                <h3 data-i18n="s2_h">إعلانات قصيرة للمنتجات</h3>
+                <p data-i18n="s2_p">إعلان مصوّر لمنتجك بصوت واضح ومشاهد مرتبة وشعارك في النهاية — زي إعلان «شاني» اللي نفذته من الفكرة للنسخة النهائية.</p>
+              </div>
+              <div class="service reveal">
+                <span class="num">03</span>
+                <h3 data-i18n="s3_h">تصميم وهوية بصرية</h3>
+                <p data-i18n="s3_p">منشورات وأغلفة وصفحات تعريف وشعارات بسيطة نظيفة، بألوان وخطوط تناسب علامتك وتظهر بشكل احترافي على الجوال.</p>
+              </div>
+              <div class="service reveal">
+                <span class="num">04</span>
+                <h3 data-i18n="s4_h">محتوى بالذكاء الاصطناعي</h3>
+                <p data-i18n="s4_p">صور ومشاهد سينمائية وأغاني وكلمات مولّدة بأدوات الذكاء الاصطناعي، مع مراجعة بشرية للتفاصيل عشان النتيجة تكون واقعية وبدون أخطاء مزعجة.</p>
+              </div>
+              <div class="service reveal">
+                <span class="num">05</span>
+                <h3 data-i18n="s5_h">كتابة ومقالات</h3>
+                <p data-i18n="s5_p">نصوص تعريفية ومقالات رأي عن التصميم والمحتوى والذكاء الاصطناعي، بصوتك أنت وبصمتك الخاصة.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="work">
+          <div class="bgfx" aria-hidden="true"></div>
+          <span class="ghost-num" aria-hidden="true">03</span>
+          <div class="wrap">
+            <div class="reveal">
+              <h2 data-i18n="work_h">من أعمالي ومشاريعي</h2>
+              <p class="section-sub" data-i18n="work_sub">نماذج من الشغل اللي أبنيه وأطوّره باستمرار.</p>
+            </div>
+            <div class="work-grid">
+              <article class="work-card reveal">
+                <span class="tag" data-i18n="w1_tag">إعلان منتج</span>
+                <h3 data-i18n="w1_h">إعلان «شاني» — كريم صابون</h3>
+                <p data-i18n="w1_p">إعلان سوداني كامل: مشاهد متسلسلة بصوت سوداني واضح، أغنية خاصة، والشعار الأصلي في الختام. راجعت كل مشهد لحد ما طلعت النسخة النهائية المعتمدة.</p>
+              </article>
+              <article class="work-card reveal">
+                <span class="tag" data-i18n="w2_tag">موسيقى بالذكاء الاصطناعي</span>
+                <h3 data-i18n="w2_h">أغاني من كلماتي وتجريبي</h3>
+                <p data-i18n="w2_p">أكتب الكلمات وأولّد الأغاني بأدوات الذكاء الاصطناعي، من أغاني للأم والوطن لحد تجارب بألوان سودانية مختلفة، وأحمي أعمالي من إعادة المزج.</p>
+              </article>
+              <article class="work-card reveal">
+                <span class="tag" data-i18n="w3_tag">مشاهد سينمائية</span>
+                <h3 data-i18n="w3_h">فيديوهات وصور واقعية</h3>
+                <p data-i18n="w3_p">مشاهد سينمائية مولّدة ومُحسّنة بعناية في التفاصيل: ملامح سودانية، ملابس وشعارات واضحة، وجودة عالية بدون تشويه أو غباش.</p>
+              </article>
+              <article class="work-card reveal">
+                <span class="tag" data-i18n="w4_tag">كتابة</span>
+                <h3 data-i18n="w4_h">مقالات عن التصميم والذكاء الاصطناعي</h3>
+                <p data-i18n="w4_p">أكتب عن بصمة المصمم العربي في زمن الذكاء الاصطناعي، وأشارك تجربتي في التعلم بالإنشاء مع الجمهور على صفحاتي.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="how">
+          <div class="bgfx" aria-hidden="true"></div>
+          <span class="ghost-num" aria-hidden="true">04</span>
+          <div class="wrap">
+            <div class="reveal">
+              <h2 data-i18n="how_h">كيف نشتغل مع بعض؟</h2>
+              <p class="section-sub" data-i18n="how_sub">ثلاث خطوات بسيطة، بدون تعقيد.</p>
+            </div>
+            <div class="steps">
+              <div class="step reveal">
+                <div class="n">1</div>
+                <h3 data-i18n="step1_h">أرسل لي فكرتك</h3>
+                <p data-i18n="step1_p">اكتب لي على البريد شنو داير: إعلان، فيديو، تصميم، أو تطوير صفحة — حتى لو الفكرة لسه بسيطة.</p>
+              </div>
+              <div class="step reveal">
+                <div class="n">2</div>
+                <h3 data-i18n="step2_h">نتفق على الشكل</h3>
+                <p data-i18n="step2_p">نحدد الأسلوب والمدة والتكلفة والموعد، وأوريك تصوراً أولياً قبل التنفيذ الكامل.</p>
+              </div>
+              <div class="step reveal">
+                <div class="n">3</div>
+                <h3 data-i18n="step3_h">تنفيذ وتسليم</h3>
+                <p data-i18n="step3_p">أنفذ الشغل وأراجعه معاك، وتستلم الملف النهائي جاهزاً للنشر على صفحاتك.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="contact" class="contact">
+          <div class="bgfx" aria-hidden="true"></div>
+          <span class="ghost-num" aria-hidden="true">05</span>
+          <div class="wrap">
+            <div class="reveal">
+              <h2 data-i18n="contact_h">تواصل معي</h2>
+              <p class="section-sub" data-i18n="contact_sub">عندك مشروع، منتج، أو فكرة محتوى؟ راسلني وأرد عليك من بريدي الاحترافي.</p>
+            </div>
+            <div class="contact-box">
+              <div class="contact-grid">
+                <div>
+                  <a class="big-mail" href="mailto:info@mohieldinazyi.com">info@mohieldinazyi.com</a>
+                  <div class="contact-actions">
+                    <a class="btn btn-primary btn-small" id="sendMailLink" href="mailto:info@mohieldinazyi.com?subject=%D8%B7%D9%84%D8%A8%20%D8%B4%D8%BA%D9%84%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%D9%83" data-i18n="contact_send">أرسل بريداً الآن</a>
+                    <button class="btn btn-ghost btn-small" type="button" id="copyEmail" data-i18n="contact_copy">انسخ البريد</button>
+                  </div>
+                  <div class="social-row">
+                    <a href="https://facebook.com/Mohieldin.Azyi" target="_blank" rel="noopener">
+                      <span class="who"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg>Facebook</span><span class="handle">Mohieldin.Azyi</span>
+                    </a>
+                    <a href="https://instagram.com/mohieldin.azyi" target="_blank" rel="noopener">
+                      <span class="who"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>Instagram</span><span class="handle">@mohieldin.azyi</span>
+                    </a>
+                    <a href="https://www.tiktok.com/@mohieldin.azyi" target="_blank" rel="noopener">
+                      <span class="who"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 3c.4 2 1.8 3.6 3.9 3.9v3c-1.5 0-2.9-.5-3.9-1.3v6.1c0 3.4-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.2 15c0-3.2 2.6-5.7 5.9-5.5v3.1c-1.5-.3-2.9.8-2.9 2.4 0 1.4 1.1 2.5 2.5 2.5 1.6 0 2.7-1.2 2.7-3V3h3.2z"/></svg>TikTok</span><span class="handle">@mohieldin.azyi</span>
+                    </a>
+                    <a href="https://mohieldinazyi.com" target="_blank" rel="noopener">
+                      <span data-i18n="social_site">موقعي</span><span class="handle">mohieldinazyi.com</span>
+                    </a>
+                  </div>
+                </div>
+                <form id="mailForm">
+                  <label><span data-i18n="form_name">اسمك</span>
+                    <input type="text" id="fName" autocomplete="name" data-i18n-ph="ph_name" placeholder="مثال: أحمد محمد" />
+                  </label>
+                  <label><span data-i18n="form_type">نوع الشغل</span>
+                    <select id="fType">
+                      <option data-i18n="opt1">إعلان قصير لمنتج</option>
+                      <option data-i18n="opt2">فيديو / محتوى اجتماعي</option>
+                      <option data-i18n="opt3">تصميم وهوية بصرية</option>
+                      <option data-i18n="opt4">محتوى بالذكاء الاصطناعي</option>
+                      <option data-i18n="opt5">كتابة ومقالات</option>
+                      <option data-i18n="opt6">شيء آخر</option>
+                    </select>
+                  </label>
+                  <label><span data-i18n="form_msg">رسالتك</span>
+                    <textarea id="fMsg" data-i18n-ph="ph_msg" placeholder="اكتب فكرتك باختصار: شنو المنتج أو الصفحة، وشنو النتيجة اللي دايرها؟"></textarea>
+                  </label>
+                  <button class="btn btn-primary" type="submit" data-i18n="form_submit">جهّز الرسالة وأرسلها من بريدك</button>
+                  <p class="form-note" data-i18n="form_note">الزر يفتح تطبيق البريد عندك والرسالة جاهزة موجهة إلى info@mohieldinazyi.com — راجعها واضغط إرسال.</p>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <div class="wrap footer-inner">
+          <span>© <span id="year">2026</span> <span data-i18n="footer_name">محي الدين عزي</span> · <span class="latin">Mohieldin Azyi</span></span>
+          <div class="social-icons footer-socials">
+            <a href="https://facebook.com/Mohieldin.Azyi" target="_blank" rel="noopener" aria-label="Facebook — Mohieldin Azyi"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a>
+            <a href="https://instagram.com/mohieldin.azyi" target="_blank" rel="noopener" aria-label="Instagram — @mohieldin.azyi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="https://www.tiktok.com/@mohieldin.azyi" target="_blank" rel="noopener" aria-label="TikTok — @mohieldin.azyi"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 3c.4 2 1.8 3.6 3.9 3.9v3c-1.5 0-2.9-.5-3.9-1.3v6.1c0 3.4-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.2 15c0-3.2 2.6-5.7 5.9-5.5v3.1c-1.5-.3-2.9.8-2.9 2.4 0 1.4 1.1 2.5 2.5 2.5 1.6 0 2.7-1.2 2.7-3V3h3.2z"/></svg></a>
+          </div>
+          <a href="mailto:info@mohieldinazyi.com">info@mohieldinazyi.com</a>
+        </div>
+      </footer>
+    </div>
+
+    <div id="secBadge" aria-hidden="true"><b>00 / 05</b><span>الرئيسية</span></div>
+    <div class="toast" id="toast" role="status" aria-live="polite"><span id="toastText"></span></div>
+
+    <script>
+      (function () {
+        "use strict";
+
+        /* ---------------- Language: Arabic / English ---------------- */
+        var I18N = {
+          ar: {
+            title: "Mohieldin Azyi — محي الدين عزي",
+            meta: "محي الدين عزي — صانع محتوى رقمي ومصمم يتعلم الذكاء الاصطناعي بالإنشاء. فيديو، تصميم، إعلانات قصيرة ومحتوى بالذكاء الاصطناعي. للتواصل: info@mohieldinazyi.com",
+            nav_about: "عنّي", nav_services: "أعمل شنو", nav_work: "أعمالي", nav_contact: "تواصل معي",
+            dot_home: "الرئيسية", dot_how: "كيف نشتغل",
+            hero_hello: "أهلاً بيك، أنا",
+            hero_name: "محي الدين عزي", hero_name_sub: "Mohieldin Azyi",
+            hero_role: "صانع محتوى رقمي ومصمم، أتعلم الذكاء الاصطناعي بالإنشاء والتجربة.",
+            hero_lede: "أصنع فيديوهات وتصاميم وإعلانات قصيرة بروح سودانية، وأوظّف أدوات الذكاء الاصطناعي في الصورة والصوت والكتابة — من الفكرة الأولى لحد ما العمل يطلع للناس.",
+            hero_cta: "اطلب شغل أو تعاون", hero_tiktok: "تابعني على TikTok",
+            hero_mail_label: "للتواصل المباشر:", scroll_hint: "مرّر لأسفل", follow_me: "تابعني على منصاتي",
+            chip1: "صناعة محتوى فيديو", chip2: "تصميم", chip3: "إعلانات قصيرة",
+            chip4: "محتوى بالذكاء الاصطناعي", chip5: "أغاني وموسيقى", chip6: "كتابة ومقالات",
+            about_h: "عنّي",
+            about_sub: "أتعلم بصناعة الأشياء نفسها: كل مشروع تجربة جديدة، وكل تجربة خطوة لقدّام.",
+            about_p1: "أنا محي الدين عزي، صانع محتوى رقمي ومصمم. شغلي يدور حول الفيديو والتصميم والذكاء الاصطناعي: أصوّر وأمنتج، أصمّم الهويات والمنشورات، وأجرّب أدوات الذكاء الاصطناعي في توليد الصور والمشاهد والأغاني والكتابة.",
+            about_p2: "يهمني إن المحتوى يكون قريب من الناس وبلهجتهم وروحهم، خصوصاً المحتوى السوداني: كلمات مفهومة، صوت واضح، وصورة نظيفة بدون تشويه. وإذا عندك منتج أو فكرة أو صفحة داير تطوّرها، أقدر أساعدك تطلعها بشكل يليق بيها.",
+            facts_h: "بطاقة سريعة", fact_name_l: "الاسم", fact_field_l: "المجال",
+            fact_field_v: "محتوى رقمي وتصميم وذكاء اصطناعي",
+            fact_site_l: "الموقع", fact_mail_l: "البريد",
+            services_h: "أعمل شنو؟",
+            services_sub: "خدمات أقدر أنفذها لك من الفكرة لحد التسليم.",
+            s1_h: "فيديو ومحتوى اجتماعي",
+            s1_p: "ريلز وفيديوهات قصيرة لصفحاتك: فكرة، تصوير أو توليد مشاهد، مونتاج، تعليق وكلمات على الشاشة بلهجة قريبة من جمهورك.",
+            s2_h: "إعلانات قصيرة للمنتجات",
+            s2_p: "إعلان مصوّر لمنتجك بصوت واضح ومشاهد مرتبة وشعارك في النهاية — زي إعلان «شاني» اللي نفذته من الفكرة للنسخة النهائية.",
+            s3_h: "تصميم وهوية بصرية",
+            s3_p: "منشورات وأغلفة وصفحات تعريف وشعارات بسيطة نظيفة، بألوان وخطوط تناسب علامتك وتظهر بشكل احترافي على الجوال.",
+            s4_h: "محتوى بالذكاء الاصطناعي",
+            s4_p: "صور ومشاهد سينمائية وأغاني وكلمات مولّدة بأدوات الذكاء الاصطناعي، مع مراجعة بشرية للتفاصيل عشان النتيجة تكون واقعية وبدون أخطاء مزعجة.",
+            s5_h: "كتابة ومقالات",
+            s5_p: "نصوص تعريفية ومقالات رأي عن التصميم والمحتوى والذكاء الاصطناعي، بصوتك أنت وبصمتك الخاصة.",
+            work_h: "من أعمالي ومشاريعي",
+            work_sub: "نماذج من الشغل اللي أبنيه وأطوّره باستمرار.",
+            w1_tag: "إعلان منتج", w1_h: "إعلان «شاني» — كريم صابون",
+            w1_p: "إعلان سوداني كامل: مشاهد متسلسلة بصوت سوداني واضح، أغنية خاصة، والشعار الأصلي في الختام. راجعت كل مشهد لحد ما طلعت النسخة النهائية المعتمدة.",
+            w2_tag: "موسيقى بالذكاء الاصطناعي", w2_h: "أغاني من كلماتي وتجريبي",
+            w2_p: "أكتب الكلمات وأولّد الأغاني بأدوات الذكاء الاصطناعي، من أغاني للأم والوطن لحد تجارب بألوان سودانية مختلفة، وأحمي أعمالي من إعادة المزج.",
+            w3_tag: "مشاهد سينمائية", w3_h: "فيديوهات وصور واقعية",
+            w3_p: "مشاهد سينمائية مولّدة ومُحسّنة بعناية في التفاصيل: ملامح سودانية، ملابس وشعارات واضحة، وجودة عالية بدون تشويه أو غباش.",
+            w4_tag: "كتابة", w4_h: "مقالات عن التصميم والذكاء الاصطناعي",
+            w4_p: "أكتب عن بصمة المصمم العربي في زمن الذكاء الاصطناعي، وأشارك تجربتي في التعلم بالإنشاء مع الجمهور على صفحاتي.",
+            how_h: "كيف نشتغل مع بعض؟",
+            how_sub: "ثلاث خطوات بسيطة، بدون تعقيد.",
+            step1_h: "أرسل لي فكرتك",
+            step1_p: "اكتب لي على البريد شنو داير: إعلان، فيديو، تصميم، أو تطوير صفحة — حتى لو الفكرة لسه بسيطة.",
+            step2_h: "نتفق على الشكل",
+            step2_p: "نحدد الأسلوب والمدة والتكلفة والموعد، وأوريك تصوراً أولياً قبل التنفيذ الكامل.",
+            step3_h: "تنفيذ وتسليم",
+            step3_p: "أنفذ الشغل وأراجعه معاك، وتستلم الملف النهائي جاهزاً للنشر على صفحاتك.",
+            contact_h: "تواصل معي",
+            contact_sub: "عندك مشروع، منتج، أو فكرة محتوى؟ راسلني وأرد عليك من بريدي الاحترافي.",
+            contact_send: "أرسل بريداً الآن", contact_copy: "انسخ البريد",
+            social_site: "موقعي",
+            form_name: "اسمك", form_type: "نوع الشغل", form_msg: "رسالتك",
+            opt1: "إعلان قصير لمنتج", opt2: "فيديو / محتوى اجتماعي", opt3: "تصميم وهوية بصرية",
+            opt4: "محتوى بالذكاء الاصطناعي", opt5: "كتابة ومقالات", opt6: "شيء آخر",
+            ph_name: "مثال: أحمد محمد",
+            ph_msg: "اكتب فكرتك باختصار: شنو المنتج أو الصفحة، وشنو النتيجة اللي دايرها؟",
+            form_submit: "جهّز الرسالة وأرسلها من بريدك",
+            form_note: "الزر يفتح تطبيق البريد عندك والرسالة جاهزة موجهة إلى info@mohieldinazyi.com — راجعها واضغط إرسال.",
+            footer_name: "محي الدين عزي",
+            copied: "تم نسخ البريد: ",
+            mail_opened: "فتحنا تطبيق البريد — راجع الرسالة واضغط إرسال",
+            mail_subject: "طلب شغل من موقعك",
+            mail_subject_prefix: "طلب شغل: ",
+            mail_greeting: "السلام عليكم محي الدين،",
+            mail_iam: "أنا ",
+            mail_type: "نوع الشغل: ",
+            mail_default: "أرغب في التواصل بخصوص شغل.",
+            mail_thanks: "شكراً لك."
+          },
+          en: {
+            title: "Mohieldin Azyi — Digital Content Creator & Designer",
+            meta: "Mohieldin Azyi — digital content creator and designer learning AI by creating. Video, design, short ads and AI content. Contact: info@mohieldinazyi.com",
+            nav_about: "About", nav_services: "What I do", nav_work: "My work", nav_contact: "Contact",
+            dot_home: "Home", dot_how: "How we work",
+            hero_hello: "Welcome, I'm",
+            hero_name: "Mohieldin Azyi", hero_name_sub: "محي الدين عزي",
+            hero_role: "Digital content creator and designer, learning AI by creating and experimenting.",
+            hero_lede: "I make videos, designs and short ads with a Sudanese spirit, using AI tools for image, sound and writing — from the first idea until the work reaches people.",
+            hero_cta: "Request work or collaboration", hero_tiktok: "Follow me on TikTok",
+            hero_mail_label: "Direct contact:", scroll_hint: "Scroll down", follow_me: "Follow me on my platforms",
+            chip1: "Video content", chip2: "Design", chip3: "Short ads",
+            chip4: "AI content", chip5: "Songs & music", chip6: "Writing & articles",
+            about_h: "About me",
+            about_sub: "I learn by making things: every project is a new experiment, and every experiment is a step forward.",
+            about_p1: "I'm Mohieldin Azyi, a digital content creator and designer. My work revolves around video, design and artificial intelligence: I shoot and edit, design identities and posts, and experiment with AI tools to generate images, scenes, songs and writing.",
+            about_p2: "I care that content feels close to people, in their dialect and spirit — especially Sudanese content: clear words, a clear voice, and a clean picture with no distortion. If you have a product, an idea or a page you want to grow, I can help you present it the way it deserves.",
+            facts_h: "Quick card", fact_name_l: "Name", fact_field_l: "Field",
+            fact_field_v: "Digital content, design & AI",
+            fact_site_l: "Website", fact_mail_l: "Email",
+            services_h: "What do I do?",
+            services_sub: "Services I can deliver for you, from idea to handover.",
+            s1_h: "Video & social content",
+            s1_p: "Reels and short videos for your pages: the idea, filming or generated scenes, editing, voiceover and on-screen text in a dialect close to your audience.",
+            s2_h: "Short product ads",
+            s2_p: "A filmed ad for your product with a clear voice, tidy scenes and your logo at the end — like the “Shani” ad I produced from idea to final cut.",
+            s3_h: "Design & visual identity",
+            s3_p: "Posts, covers, profile pages and clean simple logos, with colours and fonts that suit your brand and look professional on mobile.",
+            s4_h: "AI-powered content",
+            s4_p: "Images, cinematic scenes, songs and lyrics generated with AI tools, with human review of the details so the result looks realistic and free of annoying errors.",
+            s5_h: "Writing & articles",
+            s5_p: "Profile texts and opinion articles about design, content and AI — in your own voice, with your own fingerprint.",
+            work_h: "From my work & projects",
+            work_sub: "Examples of the work I keep building and developing.",
+            w1_tag: "Product ad", w1_h: "“Shani” ad — cream soap",
+            w1_p: "A complete Sudanese ad: sequenced scenes with a clear Sudanese voice, an original song, and the original logo at the close. I reviewed every scene until the approved final version came out.",
+            w2_tag: "AI music", w2_h: "Songs from my words & experiments",
+            w2_p: "I write the lyrics and generate songs with AI tools, from songs for mother and homeland to experiments in different Sudanese colours, and I protect my work from remixing.",
+            w3_tag: "Cinematic scenes", w3_h: "Realistic videos & images",
+            w3_p: "Generated cinematic scenes, carefully enhanced in detail: Sudanese features, clear clothing and emblems, and high quality with no distortion or blur.",
+            w4_tag: "Writing", w4_h: "Articles on design & AI",
+            w4_p: "I write about the Arab designer's fingerprint in the age of AI, and share my learn-by-creating journey with the audience on my pages.",
+            how_h: "How do we work together?",
+            how_sub: "Three simple steps, no complications.",
+            step1_h: "Send me your idea",
+            step1_p: "Email me what you need: an ad, a video, a design, or developing a page — even if the idea is still simple.",
+            step2_h: "We agree on the shape",
+            step2_p: "We set the style, duration, cost and deadline, and I show you an initial concept before full production.",
+            step3_h: "Production & delivery",
+            step3_p: "I produce the work and review it with you, and you receive the final file ready to publish on your pages.",
+            contact_h: "Contact me",
+            contact_sub: "Have a project, a product, or a content idea? Write to me and I'll reply from my professional email.",
+            contact_send: "Send an email now", contact_copy: "Copy email",
+            social_site: "My website",
+            form_name: "Your name", form_type: "Type of work", form_msg: "Your message",
+            opt1: "Short product ad", opt2: "Video / social content", opt3: "Design & visual identity",
+            opt4: "AI-powered content", opt5: "Writing & articles", opt6: "Something else",
+            ph_name: "Example: Ahmed Mohamed",
+            ph_msg: "Write your idea briefly: what is the product or page, and what result do you want?",
+            form_submit: "Prepare the message & send from your email",
+            form_note: "The button opens your email app with the message ready, addressed to info@mohieldinazyi.com — review it and press send.",
+            footer_name: "Mohieldin Azyi",
+            copied: "Email copied: ",
+            mail_opened: "We opened your email app — review the message and press send",
+            mail_subject: "Work request from your website",
+            mail_subject_prefix: "Work request: ",
+            mail_greeting: "Hello Mohieldin,",
+            mail_iam: "I'm ",
+            mail_type: "Type of work: ",
+            mail_default: "I'd like to get in touch about some work.",
+            mail_thanks: "Thank you."
+          }
+        };
+
+        var lang = "ar";
+        var btnAr = document.getElementById("langAr");
+        var btnEn = document.getElementById("langEn");
+
+        function setLang(next) {
+          lang = next;
+          var t = I18N[lang];
+          document.documentElement.lang = lang;
+          document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+          document.title = t.title;
+          document.getElementById("metaDesc").setAttribute("content", t.meta);
+          var nodes = document.querySelectorAll("[data-i18n]");
+          for (var i = 0; i < nodes.length; i++) {
+            var key = nodes[i].getAttribute("data-i18n");
+            if (t[key]) nodes[i].textContent = t[key];
+          }
+          var phs = document.querySelectorAll("[data-i18n-ph]");
+          for (var j = 0; j < phs.length; j++) {
+            var pk = phs[j].getAttribute("data-i18n-ph");
+            if (t[pk]) phs[j].setAttribute("placeholder", t[pk]);
+          }
+          document.getElementById("sendMailLink").href =
+            "mailto:info@mohieldinazyi.com?subject=" + encodeURIComponent(t.mail_subject);
+          if (typeof updateBadge === "function" && typeof currentSection !== "undefined") updateBadge(currentSection);
+          if (typeof measureScroll === "function") measureScroll();
+          if (typeof cacheParallax === "function") cacheParallax();
+          btnAr.setAttribute("aria-pressed", lang === "ar" ? "true" : "false");
+          btnEn.setAttribute("aria-pressed", lang === "en" ? "true" : "false");
+        }
+        btnAr.addEventListener("click", function () { setLang("ar"); });
+        btnEn.addEventListener("click", function () { setLang("en"); });
+
+        /* ---------------- Toast + copy email + mail form ---------------- */
+        var toast = document.getElementById("toast");
+        var toastText = document.getElementById("toastText");
+        var toastTimer = null;
+        function showToast(msg) {
+          toastText.textContent = msg;
+          toast.classList.add("show");
+          clearTimeout(toastTimer);
+          toastTimer = setTimeout(function () { toast.classList.remove("show"); }, 2800);
+        }
+
+        document.getElementById("copyEmail").addEventListener("click", function () {
+          var email = "info@mohieldinazyi.com";
+          function done() { showToast(I18N[lang].copied + email); }
+          function fallback() {
+            var ta = document.createElement("textarea");
+            ta.value = email;
+            ta.style.position = "fixed"; ta.style.opacity = "0";
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand("copy"); done(); }
+            catch (e) { showToast(email); }
+            document.body.removeChild(ta);
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(email).then(done, fallback);
+          } else { fallback(); }
+        });
+
+        document.getElementById("mailForm").addEventListener("submit", function (ev) {
+          ev.preventDefault();
+          var t = I18N[lang];
+          var name = document.getElementById("fName").value.trim();
+          var type = document.getElementById("fType").value;
+          var msg = document.getElementById("fMsg").value.trim();
+          var subject = t.mail_subject_prefix + type + (name ? " — " + name : "");
+          var body = t.mail_greeting + "\n\n" +
+            (name ? t.mail_iam + name + ".\n" : "") +
+            t.mail_type + type + "\n\n" +
+            (msg || t.mail_default) +
+            "\n\n" + t.mail_thanks;
+          var a = document.createElement("a");
+          a.href = "mailto:info@mohieldinazyi.com" +
+            "?subject=" + encodeURIComponent(subject) +
+            "&body=" + encodeURIComponent(body);
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          showToast(t.mail_opened);
+        });
+
+        document.getElementById("year").textContent = new Date().getFullYear();
+
+        /* ---------------- Header state + dot navigation scroll-spy ---------------- */
+        var nav = document.getElementById("siteNav");
+        var progress = document.getElementById("progress");
+        var lastScrollY = window.scrollY, scrollVel = 0;
+        var maxScroll = 0, scrollTicking = false, navScrolled = null;
+        function measureScroll() {
+          maxScroll = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+        }
+        function applyScroll() {
+          scrollTicking = false;
+          var sy = window.scrollY;
+          var sc = sy > 24;
+          if (sc !== navScrolled) { navScrolled = sc; nav.classList.toggle("scrolled", sc); }
+          progress.style.transform = "scaleX(" + (maxScroll > 0 ? Math.min(1, sy / maxScroll) : 0).toFixed(4) + ")";
+          scrollVel += (sy - lastScrollY);
+          lastScrollY = sy;
+        }
+        function onScroll() {
+          if (!scrollTicking) { scrollTicking = true; requestAnimationFrame(applyScroll); }
+        }
+        /* Pointer parallax for fine pointers only: on touch it repainted the
+           fixed golden layers on every scroll frame and made paging stutter. */
+        var finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+        var pointerTX = 0, pointerTY = 0, pointerX = 0, pointerY = 0;
+        if (finePointer) {
+          window.addEventListener("pointermove", function (ev) {
+            pointerTX = (ev.clientX / Math.max(window.innerWidth, 1)) * 2 - 1;
+            pointerTY = (ev.clientY / Math.max(window.innerHeight, 1)) * 2 - 1;
+          }, { passive: true });
+          document.addEventListener("pointerleave", function () { pointerTX = 0; pointerTY = 0; });
+        }
+        if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          window.addEventListener("pointerdown", function (ev) {
+            var ring = document.createElement("span");
+            ring.className = "tap-ring";
+            ring.style.left = ev.clientX + "px";
+            ring.style.top = ev.clientY + "px";
+            document.body.appendChild(ring);
+            setTimeout(function () { ring.remove(); }, 900);
+          }, { passive: true });
+        }
+        window.addEventListener("scroll", onScroll, { passive: true });
+        measureScroll();
+        applyScroll();
+
+        var dots = document.querySelectorAll(".dots a");
+        var sections = ["top", "about", "services", "work", "how", "contact"].map(function (id) {
+          return document.getElementById(id);
+        });
+        var badgeEl = document.getElementById("secBadge");
+        var currentSection = "top";
+        var secOrder = ["top", "about", "services", "work", "how", "contact"];
+        function updateBadge(id) {
+          currentSection = id;
+          var idx = secOrder.indexOf(id);
+          var label = document.querySelector('.dots a[data-dot="' + id + '"] span');
+          if (!badgeEl || !label || idx < 0) return;
+          badgeEl.innerHTML = "<b>0" + idx + " / 05</b><span></span>";
+          badgeEl.querySelector("span").textContent = label.textContent;
+          badgeEl.classList.remove("pulse");
+          void badgeEl.offsetWidth;
+          badgeEl.classList.add("pulse");
+        }
+        if ("IntersectionObserver" in window) {
+          var footerEl = document.querySelector("footer");
+          if (footerEl && badgeEl) {
+            new IntersectionObserver(function (entries) {
+              badgeEl.style.opacity = entries[0].isIntersecting ? "0" : "";
+              badgeEl.style.transition = "opacity .4s ease";
+            }).observe(footerEl);
+          }
+          var spy = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                dots.forEach(function (d) {
+                  d.classList.toggle("active", d.getAttribute("data-dot") === entry.target.id);
+                });
+                document.body.setAttribute("data-section", entry.target.id);
+                updateBadge(entry.target.id);
+              }
+            });
+          }, { rootMargin: "-40% 0px -55% 0px" });
+          sections.forEach(function (s) { if (s) spy.observe(s); });
+
+          /* Stagger siblings so groups cascade in one after another */
+          document.querySelectorAll(".reveal").forEach(function (el) {
+            var sibs = Array.prototype.filter.call(el.parentElement.children, function (c) {
+              return c.classList && c.classList.contains("reveal");
+            });
+            el.dataset.delay = (Math.min(sibs.indexOf(el), 5) * 130) + "ms";
+            el.style.transitionDelay = el.dataset.delay;
+          });
+          var revealer = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.intersectionRatio > 0.1) {
+                entry.target.style.transitionDelay = entry.target.dataset.delay || "0ms";
+                entry.target.classList.add("in");
+                (function (el) {
+                  setTimeout(function () { el.style.transitionDelay = ""; }, 1800);
+                })(entry.target);
+              } else if (entry.intersectionRatio === 0) {
+                entry.target.classList.remove("in");
+              }
+            });
+          }, { threshold: [0, 0.12] });
+          document.querySelectorAll(".reveal").forEach(function (el) { revealer.observe(el); });
+          var liveIO = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              entry.target.classList.toggle("live", entry.isIntersecting);
+            });
+          }, { rootMargin: "45% 0px 45% 0px" });
+          document.querySelectorAll(".hero, section, .strip").forEach(function (el) { liveIO.observe(el); });
+        } else {
+          document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("in"); });
+          document.querySelectorAll(".hero, section, .strip").forEach(function (el) { el.classList.add("live"); });
+        }
+
+        /* ---------------- Animated golden dust ---------------- */
+        var canvas = document.getElementById("dust");
+        var ctx = canvas.getContext("2d");
+        var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        var W = 0, H = 0, particles = [], raf = null;
+
+        // Soft round sprite so larger particles glow like bokeh dust
+        var sprite = document.createElement("canvas");
+        sprite.width = sprite.height = 64;
+        var sctx = sprite.getContext("2d");
+        var grad = sctx.createRadialGradient(32, 32, 0, 32, 32, 32);
+        grad.addColorStop(0, "rgba(255,240,200,1)");
+        grad.addColorStop(0.35, "rgba(242,217,140,0.75)");
+        grad.addColorStop(0.7, "rgba(217,180,91,0.22)");
+        grad.addColorStop(1, "rgba(217,180,91,0)");
+        sctx.fillStyle = grad;
+        sctx.fillRect(0, 0, 64, 64);
+
+        function makeParticles() {
+          var count = Math.min(140, Math.max(55, Math.floor(W * H / 15000)));
+          particles = [];
+          for (var i = 0; i < count; i++) {
+            var big = Math.random() < 0.16;
+            particles.push({
+              x: Math.random() * W,
+              y: Math.random() * H,
+              r: big ? 10 + Math.random() * 24 : 1.6 + Math.random() * 4.2,
+              vx: (Math.random() - 0.5) * 0.3,
+              vy: -(0.12 + Math.random() * 0.42),
+              base: big ? 0.16 + Math.random() * 0.3 : 0.5 + Math.random() * 0.5,
+              depth: big ? 0.55 + Math.random() * 0.45 : 0.12 + Math.random() * 0.4,
+              phase: Math.random() * Math.PI * 2,
+              speed: 0.4 + Math.random() * 1.1
+            });
+          }
+        }
+        var lastW = 0, lastH = 0;
+        function resize() {
+          var w = window.innerWidth, h = window.innerHeight;
+          /* Mobile URL bar showing/hiding fires resize mid-scroll; reallocating
+             the canvas then is a visible hitch, so absorb small height changes. */
+          if (w === lastW && Math.abs(h - lastH) < 140 && particles.length) { H = h; return; }
+          lastW = w; lastH = h;
+          var dpr = Math.min(window.devicePixelRatio || 1, w < 760 ? 1.25 : 1.75);
+          W = w; H = h;
+          canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
+          canvas.style.width = "100%"; canvas.style.height = "100%";
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+          makeParticles();
+          cacheParallax();
+          measureScroll();
+          if (reduced) draw(0);
+        }
+        var heroWrap = document.querySelector(".hero .wrap");
+        var parallaxEls = document.querySelectorAll(".bgfx, .ghost-num");
+        var parallaxCache = [];
+        function cacheParallax() {
+          parallaxCache = [];
+          for (var k = 0; k < parallaxEls.length; k++) {
+            var host = parallaxEls[k].parentElement;
+            if (!host) continue;
+            var rect = host.getBoundingClientRect();
+            parallaxCache.push({
+              el: parallaxEls[k], top: rect.top + window.scrollY, height: rect.height,
+              factor: parallaxEls[k].classList.contains("ghost-num") ? 1.8 : 1
+            });
+          }
+        }
+        var lastParSy = -1, lastPx = 99, lastPy = 99;
+        function draw(now) {
+          /* Ease pointer, publish it for the background clouds, parallax the hero out on scroll */
+          pointerX += (pointerTX - pointerX) * 0.045;
+          pointerY += (pointerTY - pointerY) * 0.045;
+          scrollVel *= 0.9;
+          var sy = window.scrollY;
+          if (!reduced && sy !== lastParSy) {
+            lastParSy = sy;
+            for (var k = 0; k < parallaxCache.length; k++) {
+              var c = parallaxCache[k];
+              var relTop = c.top - sy;
+              if (relTop + c.height < -220 || relTop > H + 220) continue;
+              var prog = ((relTop + c.height / 2) - H / 2) / Math.max(H, 1);
+              c.el.style.transform = "translate3d(0," + (-prog * 58 * c.factor).toFixed(1) + "px,0)";
+            }
+            if (heroWrap && sy < H * 1.2) {
+              var fade = Math.max(0.12, 1 - sy / (H * 0.9));
+              heroWrap.style.transform = "translate3d(" + (pointerX * 11).toFixed(1) + "px," +
+                (pointerY * 8 + sy * 0.22).toFixed(1) + "px,0)";
+              heroWrap.style.opacity = sy > 4 ? fade.toFixed(3) : "";
+            }
+          }
+          if (!reduced && finePointer &&
+              (Math.abs(pointerX - lastPx) > 0.002 || Math.abs(pointerY - lastPy) > 0.002)) {
+            lastPx = pointerX; lastPy = pointerY;
+            document.documentElement.style.setProperty("--px", pointerX.toFixed(3));
+            document.documentElement.style.setProperty("--py", pointerY.toFixed(3));
+            if (heroWrap && sy < H * 1.2) {
+              heroWrap.style.transform = "translate3d(" + (pointerX * 11).toFixed(1) + "px," +
+                (pointerY * 8 + sy * 0.22).toFixed(1) + "px,0)";
+            }
+          }
+          ctx.clearRect(0, 0, W, H);
+          for (var i = 0; i < particles.length; i++) {
+            var p = particles[i];
+            var twinkle = 0.65 + 0.35 * Math.sin(p.phase + now * 0.001 * p.speed);
+            var alpha = Math.max(0, Math.min(1, p.base * twinkle));
+            if (alpha > 0.012) {
+              ctx.globalAlpha = alpha;
+              var ox = pointerX * 48 * p.depth;
+              var oy = pointerY * 34 * p.depth - (sy * 0.045 * p.depth % 44);
+              ctx.drawImage(sprite, p.x + ox - p.r, p.y + oy - p.r, p.r * 2, p.r * 2);
+            }
+            if (!reduced) {
+              p.x += p.vx + Math.sin(now * 0.0006 + p.phase) * 0.16;
+              /* Scrolling stirs the dust: faster scroll, stronger drift by depth */
+              p.y += p.vy - scrollVel * 0.032 * p.depth;
+              if (p.y < -30) { p.y = H + 30; p.x = Math.random() * W; }
+              if (p.x < -30) p.x = W + 30;
+              if (p.x > W + 30) p.x = -30;
+            }
+          }
+          ctx.globalAlpha = 1;
+        }
+        function loop(now) { draw(now); raf = requestAnimationFrame(loop); }
+
+        /* 3D tilt + cursor glow on cards (fine pointers only) */
+        if (!reduced && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+          document.querySelectorAll(".work-card, .step, .facts").forEach(function (card) {
+            card.addEventListener("pointermove", function (ev) {
+              var r = card.getBoundingClientRect();
+              var rx = ((ev.clientY - r.top) / r.height - 0.5) * -6;
+              var ry = ((ev.clientX - r.left) / r.width - 0.5) * 6;
+              card.style.transform = "perspective(850px) rotateX(" + rx.toFixed(2) + "deg) rotateY(" +
+                ry.toFixed(2) + "deg) translateY(-3px)";
+              card.style.setProperty("--gx", ((ev.clientX - r.left) / r.width * 100) + "%");
+              card.style.setProperty("--gy", ((ev.clientY - r.top) / r.height * 100) + "%");
+            });
+            card.addEventListener("pointerleave", function () { card.style.transform = ""; });
+          });
+        }
+        /* Tap ripple on buttons + pop on the side dots */
+        if (!reduced) {
+          document.querySelectorAll(".btn").forEach(function (btn) {
+            btn.addEventListener("pointerdown", function (ev) {
+              var r = btn.getBoundingClientRect();
+              var size = Math.max(r.width, r.height);
+              var rip = document.createElement("span");
+              rip.className = "ripple";
+              rip.style.width = rip.style.height = size + "px";
+              rip.style.left = (ev.clientX - r.left - size / 2) + "px";
+              rip.style.top = (ev.clientY - r.top - size / 2) + "px";
+              btn.appendChild(rip);
+              setTimeout(function () { rip.remove(); }, 700);
+            });
+          });
+          dots.forEach(function (d) {
+            d.addEventListener("click", function () {
+              d.classList.add("pop");
+              setTimeout(function () { d.classList.remove("pop"); }, 380);
+            });
+          });
+        }
+
+        resize();
+        var resizeTimer = null;
+        window.addEventListener("resize", function () {
+          clearTimeout(resizeTimer);
+          resizeTimer = setTimeout(resize, 120);
+        });
+        window.addEventListener("orientationchange", function () {
+          lastW = 0;
+          setTimeout(resize, 80);
+        });
+        window.addEventListener("load", function () { cacheParallax(); measureScroll(); });
+        if (!reduced) raf = requestAnimationFrame(loop);
+        document.addEventListener("visibilitychange", function () {
+          if (reduced) return;
+          if (document.hidden) { if (raf) cancelAnimationFrame(raf); raf = null; }
+          else if (!raf) raf = requestAnimationFrame(loop);
+        });
+      })();
+    </script>
+  </body>
+</html>
